@@ -1,0 +1,8 @@
+{
+  "name": "RealUI Mobile Curator",
+  "short_name": "RealUI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08090a",
+  "theme_color": "#08090a"
+}

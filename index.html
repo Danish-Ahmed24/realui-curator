@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#08090a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>RealUI Mobile Curator</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>RealUI Curator</span>
+    </div>
+    <button type="button" class="sync-pill" id="quickSyncBtn">
+      <span id="syncLabel">Sync</span>
+    </button>
+  </header>
+
+  <main class="views">
+    <!-- VIEW 1: BROWSE CANDIDATES -->
+    <section class="view active" id="view-browse">
+      <div class="sticky-controls">
+        <input type="search" id="searchInput" class="search-box" placeholder="Search 607 sites..." />
+        <div class="cat-chips" id="catChips"></div>
+        <div class="meta-bar">
+          <span id="browseMeta">Loading...</span>
+          <label class="toggle-sm">
+            <input type="checkbox" id="showSkippedToggle" />
+            Skipped (<span id="skippedCount">0</span>)
+          </label>
+        </div>
+      </div>
+      <div class="cards-stack" id="cardsStack"></div>
+      <div class="pager-bar">
+        <button type="button" class="btn-outline" id="prevBtn">&larr; Prev</button>
+        <span id="pageLabel" class="mono">1 / 1</span>
+        <button type="button" class="btn-outline" id="nextBtn">Next &rarr;</button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: APPROVED BUCKET -->
+    <section class="view" id="view-approved">
+      <div class="section-head">
+        <h2>Approved Queue (<span id="approvedCountTitle">0</span>)</h2>
+        <p class="sub">Tap <strong>Sync</strong> to push these to your private GitHub repo, then run <code>node dist/cli.js pull-queue</code> on your PC.</p>
+        <div class="row-gap">
+          <button type="button" class="btn-primary" id="pushApprovedBtn">Sync to GitHub</button>
+          <button type="button" class="btn-outline" id="copyApprovedBtn">Copy JSON</button>
+        </div>
+      </div>
+      <div class="cards-stack" id="approvedStack"></div>
+    </section>
+
+    <!-- VIEW 3: ADD CUSTOM SITE -->
+    <section class="view" id="view-add">
+      <div class="section-head">
+        <h2>Add Custom Site</h2>
+        <p class="sub">Found a great website on X or Safari? Add it directly to your Approved Queue.</p>
+      </div>
+      <form class="add-form" id="addForm">
+        <label class="field">
+          <span>Site Name</span>
+          <input type="text" id="addTitle" placeholder="e.g. Stripe Press" required />
+        </label>
+        <label class="field">
+          <span>Website URL</span>
+          <input type="url" id="addUrl" placeholder="https://press.stripe.com" required />
+        </label>
+        <label class="field">
+          <span>Category</span>
+          <select id="addCategory">
+            <option value="devtools">devtools</option>
+            <option value="ai">ai</option>
+            <option value="fintech">fintech</option>
+            <option value="productivity">productivity</option>
+            <option value="portfolios-studios">portfolios-studios</option>
+            <option value="ecommerce-consumer">ecommerce-consumer</option>
+            <option value="aerospace-hardware">aerospace-hardware</option>
+            <option value="media-editorial">media-editorial</option>
+            <option value="crypto-web3">crypto-web3</option>
+            <option value="health-lifestyle">health-lifestyle</option>
+            <option value="security-enterprise">security-enterprise</option>
+            <option value="data-analytics">data-analytics</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-primary full-w">+ Add &amp; Approve Site</button>
+      </form>
+    </section>
+
+    <!-- VIEW 4: GITHUB SYNC SETUP -->
+    <section class="view" id="view-setup">
+      <div class="section-head">
+        <h2>GitHub Sync Setup</h2>
+        <p class="sub">Your token stays <strong>only inside your phone's browser localStorage</strong> and talks directly to <code>api.github.com</code>.</p>
+      </div>
+      <form class="add-form" id="syncConfigForm">
+        <label class="field">
+          <span>GitHub Repo (owner/repo)</span>
+          <input type="text" id="cfgRepo" placeholder="Danish-Ahmed24/realui-dataset" required />
+        </label>
+        <label class="field">
+          <span>Branch</span>
+          <input type="text" id="cfgBranch" value="main" required />
+        </label>
+        <label class="field">
+          <span>GitHub Token (saved locally on phone)</span>
+          <input type="password" id="cfgToken" placeholder="ghp_... or github_pat_..." required />
+        </label>
+        <div class="row-gap">
+          <button type="submit" class="btn-primary full-w">Save &amp; Test Connection</button>
+        </div>
+      </form>
+
+      <div class="sync-actions-box">
+        <button type="button" class="btn-outline full-w" id="pullGithubBtn">Pull Latest Queue From GitHub</button>
+        <button type="button" class="btn-outline full-w" id="pushGithubBtn">Push My Picks To GitHub</button>
+        <p class="sub mono" id="lastSyncStatus">Not synced yet.</p>
+      </div>
+
+      <div class="pc-box">
+        <h3>When You Get Home to Your PC</h3>
+        <code>node dist/cli.js pull-queue</code>
+        <code>node dist/cli.js harvest</code>
+        <code>node dist/cli.js publish</code>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-view="browse">
+      <span class="nav-icon">&#9776;</span>
+      <span>Browse</span>
+    </button>
+    <button class="nav-item" data-view="approved">
+      <span class="nav-icon">&#10003;</span>
+      <span>Approved <b id="navApprovedCount">0</b></span>
+    </button>
+    <button class="nav-item" data-view="add">
+      <span class="nav-icon">+</span>
+      <span>Add</span>
+    </button>
+    <button class="nav-item" data-view="setup">
+      <span class="nav-icon">&#8635;</span>
+      <span>Sync</span>
+    </button>
+  </nav>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

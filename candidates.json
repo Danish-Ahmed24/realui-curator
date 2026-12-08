@@ -1,0 +1,7488 @@
+[
+  {
+    "slug": "linear",
+    "title": "Linear",
+    "url": "https://linear.app",
+    "category": "devtools",
+    "niche": "issue-tracker",
+    "tags": [
+      "dark-mode",
+      "precision",
+      "saas",
+      "glassmorphism"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "vercel",
+    "title": "Vercel",
+    "url": "https://vercel.com",
+    "category": "devtools",
+    "niche": "cloud-frontend",
+    "tags": [
+      "monochrome",
+      "swiss-grid",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "supabase",
+    "title": "Supabase",
+    "url": "https://supabase.com",
+    "category": "devtools",
+    "niche": "postgres-baas",
+    "tags": [
+      "dark-mode",
+      "emerald",
+      "open-source"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "resend",
+    "title": "Resend",
+    "url": "https://resend.com",
+    "category": "devtools",
+    "niche": "email-api",
+    "tags": [
+      "dark-mode",
+      "minimal",
+      "developer-api"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "raycast",
+    "title": "Raycast",
+    "url": "https://www.raycast.com",
+    "category": "devtools",
+    "niche": "desktop-launcher",
+    "tags": [
+      "dark-mode",
+      "macos",
+      "keyboard-first"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "clerk",
+    "title": "Clerk",
+    "url": "https://clerk.com",
+    "category": "devtools",
+    "niche": "authentication",
+    "tags": [
+      "developer-ui",
+      "clean",
+      "components"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "neon",
+    "title": "Neon",
+    "url": "https://neon.tech",
+    "category": "devtools",
+    "niche": "serverless-postgres",
+    "tags": [
+      "dark-mode",
+      "neon-accent",
+      "technical"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "railway",
+    "title": "Railway",
+    "url": "https://railway.com",
+    "category": "devtools",
+    "niche": "cloud-deployment",
+    "tags": [
+      "dark-mode",
+      "canvas-graph",
+      "infrastructure"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "fly-io",
+    "title": "Fly.io",
+    "url": "https://fly.io",
+    "category": "devtools",
+    "niche": "edge-compute",
+    "tags": [
+      "illustrated",
+      "editorial",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cloudflare",
+    "title": "Cloudflare",
+    "url": "https://www.cloudflare.com",
+    "category": "devtools",
+    "niche": "edge-network",
+    "tags": [
+      "enterprise",
+      "orange-accent",
+      "infrastructure"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "sentry",
+    "title": "Sentry",
+    "url": "https://sentry.io",
+    "category": "devtools",
+    "niche": "observability",
+    "tags": [
+      "expressive",
+      "developer",
+      "monitoring"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "posthog",
+    "title": "PostHog",
+    "url": "https://posthog.com",
+    "category": "devtools",
+    "niche": "product-analytics",
+    "tags": [
+      "retro-os",
+      "playful",
+      "dense-docs"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "prisma",
+    "title": "Prisma",
+    "url": "https://www.prisma.io",
+    "category": "devtools",
+    "niche": "database-orm",
+    "tags": [
+      "developer",
+      "clean",
+      "typescript"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "turso",
+    "title": "Turso",
+    "url": "https://turso.tech",
+    "category": "devtools",
+    "niche": "edge-sqlite",
+    "tags": [
+      "dark-mode",
+      "teal-accent",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "upstash",
+    "title": "Upstash",
+    "url": "https://upstash.com",
+    "category": "devtools",
+    "niche": "serverless-data",
+    "tags": [
+      "emerald",
+      "clean",
+      "serverless"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "mintlify",
+    "title": "Mintlify",
+    "url": "https://mintlify.com",
+    "category": "devtools",
+    "niche": "documentation",
+    "tags": [
+      "docs",
+      "clean",
+      "typography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "retool",
+    "title": "Retool",
+    "url": "https://retool.com",
+    "category": "devtools",
+    "niche": "internal-tools",
+    "tags": [
+      "enterprise",
+      "b2b",
+      "industrial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "trigger-dev",
+    "title": "Trigger.dev",
+    "url": "https://trigger.dev",
+    "category": "devtools",
+    "niche": "background-jobs",
+    "tags": [
+      "dark-mode",
+      "code-centric",
+      "green-accent"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "render",
+    "title": "Render",
+    "url": "https://render.com",
+    "category": "devtools",
+    "niche": "cloud-paas",
+    "tags": [
+      "swiss-grid",
+      "geometric",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "warp",
+    "title": "Warp",
+    "url": "https://www.warp.dev",
+    "category": "devtools",
+    "niche": "terminal",
+    "tags": [
+      "dark-mode",
+      "terminal",
+      "macos"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "zed",
+    "title": "Zed",
+    "url": "https://zed.dev",
+    "category": "devtools",
+    "niche": "code-editor",
+    "tags": [
+      "minimal",
+      "rust",
+      "precision"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "tailscale",
+    "title": "Tailscale",
+    "url": "https://tailscale.com",
+    "category": "devtools",
+    "niche": "mesh-vpn",
+    "tags": [
+      "light-mode",
+      "approachable",
+      "networking"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "doppler",
+    "title": "Doppler",
+    "url": "https://www.doppler.com",
+    "category": "devtools",
+    "niche": "secrets-manager",
+    "tags": [
+      "dark-mode",
+      "security",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "knock",
+    "title": "Knock",
+    "url": "https://knock.app",
+    "category": "devtools",
+    "niche": "notifications-api",
+    "tags": [
+      "clean",
+      "api",
+      "saas"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "inngest",
+    "title": "Inngest",
+    "url": "https://www.inngest.com",
+    "category": "devtools",
+    "niche": "durable-workflows",
+    "tags": [
+      "dark-mode",
+      "workflow",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "github",
+    "title": "GitHub",
+    "url": "https://github.com",
+    "category": "devtools",
+    "niche": "code-hosting",
+    "tags": [
+      "dark-mode",
+      "developer",
+      "platform"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "gitlab",
+    "title": "GitLab",
+    "url": "https://about.gitlab.com",
+    "category": "devtools",
+    "niche": "devsecops",
+    "tags": [
+      "enterprise",
+      "devops",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "anthropic",
+    "title": "Anthropic",
+    "url": "https://www.anthropic.com",
+    "category": "ai",
+    "niche": "ai-research",
+    "tags": [
+      "editorial",
+      "warm-paper",
+      "serif"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "openai",
+    "title": "OpenAI",
+    "url": "https://openai.com",
+    "category": "ai",
+    "niche": "frontier-ai",
+    "tags": [
+      "minimal",
+      "editorial",
+      "high-whitespace"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cursor",
+    "title": "Cursor",
+    "url": "https://www.cursor.com",
+    "category": "ai",
+    "niche": "ai-code-editor",
+    "tags": [
+      "ai",
+      "ide",
+      "product-showcase"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "perplexity",
+    "title": "Perplexity",
+    "url": "https://www.perplexity.ai",
+    "category": "ai",
+    "niche": "answer-engine",
+    "tags": [
+      "search",
+      "editorial",
+      "teal-accent"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "elevenlabs",
+    "title": "ElevenLabs",
+    "url": "https://elevenlabs.io",
+    "category": "ai",
+    "niche": "voice-ai",
+    "tags": [
+      "editorial",
+      "audio",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "runway",
+    "title": "Runway",
+    "url": "https://runwayml.com",
+    "category": "ai",
+    "niche": "generative-video",
+    "tags": [
+      "cinematic",
+      "editorial",
+      "creative-ai"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "v0",
+    "title": "v0 by Vercel",
+    "url": "https://v0.dev",
+    "category": "ai",
+    "niche": "generative-ui",
+    "tags": [
+      "monochrome",
+      "prompt-ui",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "replit",
+    "title": "Replit",
+    "url": "https://replit.com",
+    "category": "ai",
+    "niche": "cloud-coding",
+    "tags": [
+      "developer",
+      "ai-agent",
+      "modern"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cohere",
+    "title": "Cohere",
+    "url": "https://cohere.com",
+    "category": "ai",
+    "niche": "enterprise-ai",
+    "tags": [
+      "editorial",
+      "nature-palette",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "mistral",
+    "title": "Mistral AI",
+    "url": "https://mistral.ai",
+    "category": "ai",
+    "niche": "open-models",
+    "tags": [
+      "retro-pixel",
+      "warm-orange",
+      "european"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "huggingface",
+    "title": "Hugging Face",
+    "url": "https://huggingface.co",
+    "category": "ai",
+    "niche": "ml-hub",
+    "tags": [
+      "community",
+      "dense-hub",
+      "open-source"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "harvey",
+    "title": "Harvey",
+    "url": "https://www.harvey.ai",
+    "category": "ai",
+    "niche": "legal-ai",
+    "tags": [
+      "dark-mode",
+      "austere",
+      "serif",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "suno",
+    "title": "Suno",
+    "url": "https://suno.com",
+    "category": "ai",
+    "niche": "music-ai",
+    "tags": [
+      "consumer-ai",
+      "audio",
+      "vibrant"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "luma-ai",
+    "title": "Luma AI",
+    "url": "https://lumalabs.ai",
+    "category": "ai",
+    "niche": "3d-video-ai",
+    "tags": [
+      "cinematic",
+      "dark-mode",
+      "visual"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "together-ai",
+    "title": "Together AI",
+    "url": "https://www.together.ai",
+    "category": "ai",
+    "niche": "ai-cloud",
+    "tags": [
+      "inference",
+      "enterprise",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "groq",
+    "title": "Groq",
+    "url": "https://groq.com",
+    "category": "ai",
+    "niche": "lpu-inference",
+    "tags": [
+      "hardware-ai",
+      "orange-accent",
+      "speed"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "fireworks-ai",
+    "title": "Fireworks AI",
+    "url": "https://fireworks.ai",
+    "category": "ai",
+    "niche": "inference-api",
+    "tags": [
+      "dark-mode",
+      "developer-ai",
+      "api"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "scale-ai",
+    "title": "Scale AI",
+    "url": "https://scale.com",
+    "category": "ai",
+    "niche": "data-engine",
+    "tags": [
+      "dark-mode",
+      "enterprise",
+      "3d-graphics"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "sierra",
+    "title": "Sierra",
+    "url": "https://sierra.ai",
+    "category": "ai",
+    "niche": "customer-agents",
+    "tags": [
+      "warm-editorial",
+      "enterprise",
+      "serif"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "writer",
+    "title": "Writer",
+    "url": "https://writer.com",
+    "category": "ai",
+    "niche": "enterprise-genai",
+    "tags": [
+      "editorial",
+      "bold-type",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "stripe",
+    "title": "Stripe",
+    "url": "https://stripe.com",
+    "category": "fintech",
+    "niche": "payments-infrastructure",
+    "tags": [
+      "gradients",
+      "interactive",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "ramp",
+    "title": "Ramp",
+    "url": "https://ramp.com",
+    "category": "fintech",
+    "niche": "corporate-spend",
+    "tags": [
+      "lime-accent",
+      "b2b",
+      "sharp-type"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "mercury",
+    "title": "Mercury",
+    "url": "https://mercury.com",
+    "category": "fintech",
+    "niche": "startup-banking",
+    "tags": [
+      "calm",
+      "precision",
+      "banking"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "wise",
+    "title": "Wise",
+    "url": "https://wise.com",
+    "category": "fintech",
+    "niche": "cross-border-fx",
+    "tags": [
+      "bright-green",
+      "bold-display",
+      "consumer-fintech"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "brex",
+    "title": "Brex",
+    "url": "https://www.brex.com",
+    "category": "fintech",
+    "niche": "spend-management",
+    "tags": [
+      "enterprise",
+      "orange-accent",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "plaid",
+    "title": "Plaid",
+    "url": "https://plaid.com",
+    "category": "fintech",
+    "niche": "open-banking-api",
+    "tags": [
+      "clean",
+      "api",
+      "fintech"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "adyen",
+    "title": "Adyen",
+    "url": "https://www.adyen.com",
+    "category": "fintech",
+    "niche": "global-payments",
+    "tags": [
+      "green-accent",
+      "european",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "coinbase",
+    "title": "Coinbase",
+    "url": "https://www.coinbase.com",
+    "category": "fintech",
+    "niche": "crypto-exchange",
+    "tags": [
+      "blue-accent",
+      "trust",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "robinhood",
+    "title": "Robinhood",
+    "url": "https://robinhood.com",
+    "category": "fintech",
+    "niche": "retail-investing",
+    "tags": [
+      "high-contrast",
+      "neon-green",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "klarna",
+    "title": "Klarna",
+    "url": "https://www.klarna.com",
+    "category": "fintech",
+    "niche": "bnpl-shopping",
+    "tags": [
+      "pink-accent",
+      "consumer",
+      "bold"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "revolut",
+    "title": "Revolut",
+    "url": "https://www.revolut.com",
+    "category": "fintech",
+    "niche": "neobank",
+    "tags": [
+      "sleek",
+      "3d-cards",
+      "consumer-bank"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "monzo",
+    "title": "Monzo",
+    "url": "https://monzo.com",
+    "category": "fintech",
+    "niche": "uk-neobank",
+    "tags": [
+      "friendly",
+      "coral-accent",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "rippling",
+    "title": "Rippling",
+    "url": "https://www.rippling.com",
+    "category": "fintech",
+    "niche": "workforce-payroll",
+    "tags": [
+      "warm-burgundy",
+      "yellow-accent",
+      "b2b-saas"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "carta",
+    "title": "Carta",
+    "url": "https://carta.com",
+    "category": "fintech",
+    "niche": "equity-cap-table",
+    "tags": [
+      "editorial-serif",
+      "institutional",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "deel",
+    "title": "Deel",
+    "url": "https://www.deel.com",
+    "category": "fintech",
+    "niche": "global-payroll",
+    "tags": [
+      "b2b",
+      "global",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "gusto",
+    "title": "Gusto",
+    "url": "https://gusto.com",
+    "category": "fintech",
+    "niche": "smb-payroll",
+    "tags": [
+      "warm",
+      "friendly",
+      "smb"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "airwallex",
+    "title": "Airwallex",
+    "url": "https://www.airwallex.com",
+    "category": "fintech",
+    "niche": "global-treasury",
+    "tags": [
+      "enterprise",
+      "fintech",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "paddle",
+    "title": "Paddle",
+    "url": "https://www.paddle.com",
+    "category": "fintech",
+    "niche": "merchant-of-record",
+    "tags": [
+      "yellow-accent",
+      "dark-sections",
+      "saas-billing"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "lemonsqueezy",
+    "title": "Lemon Squeezy",
+    "url": "https://www.lemonsqueezy.com",
+    "category": "fintech",
+    "niche": "digital-commerce",
+    "tags": [
+      "purple-yellow",
+      "creator",
+      "friendly"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "polar",
+    "title": "Polar",
+    "url": "https://polar.sh",
+    "category": "fintech",
+    "niche": "developer-monetization",
+    "tags": [
+      "dark-mode",
+      "minimal",
+      "open-source"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "notion",
+    "title": "Notion",
+    "url": "https://www.notion.so",
+    "category": "productivity",
+    "niche": "workspace-wiki",
+    "tags": [
+      "light-mode",
+      "illustrated",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "figma",
+    "title": "Figma",
+    "url": "https://www.figma.com",
+    "category": "productivity",
+    "niche": "collaborative-design",
+    "tags": [
+      "playful-blocks",
+      "bold-type",
+      "creative"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "framer",
+    "title": "Framer",
+    "url": "https://www.framer.com",
+    "category": "productivity",
+    "niche": "web-builder",
+    "tags": [
+      "dark-mode",
+      "motion",
+      "interactive"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "loom",
+    "title": "Loom",
+    "url": "https://www.loom.com",
+    "category": "productivity",
+    "niche": "async-video",
+    "tags": [
+      "friendly",
+      "rounded",
+      "collaboration"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "slack",
+    "title": "Slack",
+    "url": "https://slack.com",
+    "category": "productivity",
+    "niche": "team-messaging",
+    "tags": [
+      "aubergine",
+      "enterprise",
+      "friendly"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "miro",
+    "title": "Miro",
+    "url": "https://miro.com",
+    "category": "productivity",
+    "niche": "visual-whiteboard",
+    "tags": [
+      "yellow-canvas",
+      "collaborative",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "airtable",
+    "title": "Airtable",
+    "url": "https://www.airtable.com",
+    "category": "productivity",
+    "niche": "connected-apps",
+    "tags": [
+      "clean",
+      "structured",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "craft",
+    "title": "Craft",
+    "url": "https://www.craft.do",
+    "category": "productivity",
+    "niche": "native-docs",
+    "tags": [
+      "apple-craft",
+      "tactile",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "pitch",
+    "title": "Pitch",
+    "url": "https://pitch.com",
+    "category": "productivity",
+    "niche": "presentations",
+    "tags": [
+      "vibrant",
+      "modern",
+      "decks"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "coda",
+    "title": "Coda",
+    "url": "https://coda.io",
+    "category": "productivity",
+    "niche": "all-in-one-doc",
+    "tags": [
+      "warm",
+      "editorial",
+      "productivity"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "superhuman",
+    "title": "Superhuman",
+    "url": "https://superhuman.com",
+    "category": "productivity",
+    "niche": "speed-email",
+    "tags": [
+      "dark-mode",
+      "luxury-saas",
+      "keyboard"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cal-com",
+    "title": "Cal.com",
+    "url": "https://cal.com",
+    "category": "productivity",
+    "niche": "scheduling-infra",
+    "tags": [
+      "monochrome",
+      "open-source",
+      "bento"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "dub",
+    "title": "Dub",
+    "url": "https://dub.co",
+    "category": "productivity",
+    "niche": "link-attribution",
+    "tags": [
+      "clean",
+      "bento",
+      "modern-saas"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "todoist",
+    "title": "Todoist",
+    "url": "https://www.todoist.com",
+    "category": "productivity",
+    "niche": "task-manager",
+    "tags": [
+      "warm-light",
+      "calm",
+      "consumer-saas"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "obsidian",
+    "title": "Obsidian",
+    "url": "https://obsidian.md",
+    "category": "productivity",
+    "niche": "local-knowledge",
+    "tags": [
+      "dark-mode",
+      "purple-accent",
+      "markdown"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "readwise",
+    "title": "Readwise",
+    "url": "https://readwise.io",
+    "category": "productivity",
+    "niche": "reading-retention",
+    "tags": [
+      "literary",
+      "minimal",
+      "typography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "arc",
+    "title": "Arc Browser",
+    "url": "https://arc.net",
+    "category": "productivity",
+    "niche": "web-browser",
+    "tags": [
+      "playful",
+      "handcrafted",
+      "creative"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "granola",
+    "title": "Granola",
+    "url": "https://www.granola.ai",
+    "category": "productivity",
+    "niche": "ai-meeting-notepad",
+    "tags": [
+      "warm",
+      "minimal",
+      "tactile"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "attio",
+    "title": "Attio",
+    "url": "https://attio.com",
+    "category": "productivity",
+    "niche": "next-gen-crm",
+    "tags": [
+      "light-mode",
+      "hairline-grid",
+      "precision-b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "clay",
+    "title": "Clay",
+    "url": "https://www.clay.com",
+    "category": "productivity",
+    "niche": "gtm-data-automation",
+    "tags": [
+      "creative-b2b",
+      "tactile-3d",
+      "modern"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "atlassian",
+    "title": "Atlassian",
+    "url": "https://www.atlassian.com",
+    "category": "productivity",
+    "niche": "enterprise-work",
+    "tags": [
+      "blue-accent",
+      "enterprise",
+      "design-system"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "canva",
+    "title": "Canva",
+    "url": "https://www.canva.com",
+    "category": "productivity",
+    "niche": "visual-suite",
+    "tags": [
+      "accessible",
+      "vibrant",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "webflow",
+    "title": "Webflow",
+    "url": "https://webflow.com",
+    "category": "productivity",
+    "niche": "visual-web-dev",
+    "tags": [
+      "dark-mode",
+      "blue-accent",
+      "web-design"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "squarespace",
+    "title": "Squarespace",
+    "url": "https://www.squarespace.com",
+    "category": "productivity",
+    "niche": "website-publishing",
+    "tags": [
+      "editorial",
+      "luxury",
+      "photography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "wix-studio",
+    "title": "Wix Studio",
+    "url": "https://www.wix.com/studio",
+    "category": "productivity",
+    "niche": "agency-web-platform",
+    "tags": [
+      "high-contrast",
+      "agency",
+      "motion"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "intercom",
+    "title": "Intercom",
+    "url": "https://www.intercom.com",
+    "category": "productivity",
+    "niche": "ai-customer-service",
+    "tags": [
+      "editorial",
+      "dark-accents",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "zendesk",
+    "title": "Zendesk",
+    "url": "https://www.zendesk.com",
+    "category": "productivity",
+    "niche": "customer-support",
+    "tags": [
+      "editorial",
+      "warm",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "teenage-engineering",
+    "title": "Teenage Engineering",
+    "url": "https://teenage.engineering",
+    "category": "portfolios-studios",
+    "niche": "industrial-design",
+    "tags": [
+      "swiss-industrial",
+      "monospace",
+      "dieter-rams"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "basement-studio",
+    "title": "Basement Studio",
+    "url": "https://basement.studio",
+    "category": "portfolios-studios",
+    "niche": "creative-dev-studio",
+    "tags": [
+      "dark-mode",
+      "brutalist",
+      "webgl"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "studio-freight",
+    "title": "Studio Freight",
+    "url": "https://studiofreight.com",
+    "category": "portfolios-studios",
+    "niche": "creative-studio",
+    "tags": [
+      "grid-brutalism",
+      "neon-accents",
+      "motion"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "lusion",
+    "title": "Lusion",
+    "url": "https://lusion.co",
+    "category": "portfolios-studios",
+    "niche": "realtime-3d-studio",
+    "tags": [
+      "webgl",
+      "awwwards",
+      "interactive"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "active-theory",
+    "title": "Active Theory",
+    "url": "https://activetheory.net",
+    "category": "portfolios-studios",
+    "niche": "experiential-studio",
+    "tags": [
+      "dark-mode",
+      "shader",
+      "futuristic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "locomotive",
+    "title": "Locomotive",
+    "url": "https://locomotive.ca",
+    "category": "portfolios-studios",
+    "niche": "digital-agency",
+    "tags": [
+      "swiss-typography",
+      "smooth-scroll",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "metalab",
+    "title": "Metalab",
+    "url": "https://www.metalab.com",
+    "category": "portfolios-studios",
+    "niche": "product-design-agency",
+    "tags": [
+      "editorial",
+      "case-studies",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "work-and-co",
+    "title": "Work & Co",
+    "url": "https://work.co",
+    "category": "portfolios-studios",
+    "niche": "digital-product-agency",
+    "tags": [
+      "austere",
+      "typography-first",
+      "grid"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "instrument",
+    "title": "Instrument",
+    "url": "https://www.instrument.com",
+    "category": "portfolios-studios",
+    "niche": "brand-digital-agency",
+    "tags": [
+      "high-contrast",
+      "editorial",
+      "case-studies"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "designstudio",
+    "title": "DesignStudio",
+    "url": "https://www.design.studio",
+    "category": "portfolios-studios",
+    "niche": "brand-agency",
+    "tags": [
+      "bold-typography",
+      "branding",
+      "showcase"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "koto",
+    "title": "Koto Studio",
+    "url": "https://koto.studio",
+    "category": "portfolios-studios",
+    "niche": "brand-identity",
+    "tags": [
+      "vibrant",
+      "case-studies",
+      "typography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "pentagram",
+    "title": "Pentagram",
+    "url": "https://www.pentagram.com",
+    "category": "portfolios-studios",
+    "niche": "design-consultancy",
+    "tags": [
+      "swiss-grid",
+      "archive",
+      "classic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "collins",
+    "title": "COLLINS",
+    "url": "https://www.wearecollins.com",
+    "category": "portfolios-studios",
+    "niche": "brand-transformation",
+    "tags": [
+      "editorial",
+      "serif",
+      "case-studies"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "bakken-baeck",
+    "title": "Bakken & Bæck",
+    "url": "https://bakkenbaeck.com",
+    "category": "portfolios-studios",
+    "niche": "european-digital-studio",
+    "tags": [
+      "editorial",
+      "experimental",
+      "nordic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "kurppa-hosk",
+    "title": "Kurppa Hosk",
+    "url": "https://kurppahosk.com",
+    "category": "portfolios-studios",
+    "niche": "scandinavian-branding",
+    "tags": [
+      "minimal",
+      "nordic",
+      "typography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "rauno-me",
+    "title": "Rauno Freiberg",
+    "url": "https://rauno.me",
+    "category": "portfolios-studios",
+    "niche": "design-engineer-portfolio",
+    "tags": [
+      "micro-interactions",
+      "craft",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "emil-kowalski",
+    "title": "Emil Kowalski",
+    "url": "https://emilkowal.ski",
+    "category": "portfolios-studios",
+    "niche": "motion-engineer-portfolio",
+    "tags": [
+      "minimal",
+      "motion",
+      "typography"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "paco-me",
+    "title": "Paco Coursey",
+    "url": "https://paco.me",
+    "category": "portfolios-studios",
+    "niche": "minimal-engineer-portfolio",
+    "tags": [
+      "monochrome",
+      "ultra-minimal",
+      "craft"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "apple",
+    "title": "Apple",
+    "url": "https://www.apple.com",
+    "category": "ecommerce-consumer",
+    "niche": "consumer-hardware",
+    "tags": [
+      "product-photography",
+      "bento",
+      "flagship"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "airbnb",
+    "title": "Airbnb",
+    "url": "https://www.airbnb.com",
+    "category": "ecommerce-consumer",
+    "niche": "travel-marketplace",
+    "tags": [
+      "card-grid",
+      "coral-accent",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "shopify",
+    "title": "Shopify",
+    "url": "https://www.shopify.com",
+    "category": "ecommerce-consumer",
+    "niche": "commerce-platform",
+    "tags": [
+      "commerce",
+      "bold",
+      "interactive"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "nothing",
+    "title": "Nothing",
+    "url": "https://nothing.tech",
+    "category": "ecommerce-consumer",
+    "niche": "consumer-electronics",
+    "tags": [
+      "dot-matrix",
+      "industrial",
+      "monochrome"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "rivian",
+    "title": "Rivian",
+    "url": "https://rivian.com",
+    "category": "ecommerce-consumer",
+    "niche": "electric-adventure",
+    "tags": [
+      "earthy",
+      "full-bleed-photo",
+      "automotive"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "porsche",
+    "title": "Porsche",
+    "url": "https://www.porsche.com",
+    "category": "ecommerce-consumer",
+    "niche": "luxury-automotive",
+    "tags": [
+      "automotive",
+      "precision",
+      "full-bleed"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "polestar",
+    "title": "Polestar",
+    "url": "https://www.polestar.com",
+    "category": "ecommerce-consumer",
+    "niche": "scandinavian-ev",
+    "tags": [
+      "swiss-minimal",
+      "monochrome",
+      "spec-driven"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "dyson",
+    "title": "Dyson",
+    "url": "https://www.dyson.com",
+    "category": "ecommerce-consumer",
+    "niche": "consumer-engineering",
+    "tags": [
+      "hardware",
+      "ecommerce",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "sonos",
+    "title": "Sonos",
+    "url": "https://www.sonos.com",
+    "category": "ecommerce-consumer",
+    "niche": "home-audio",
+    "tags": [
+      "warm-minimal",
+      "product-focus",
+      "ecommerce"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "aesop",
+    "title": "Aesop",
+    "url": "https://www.aesop.com",
+    "category": "ecommerce-consumer",
+    "niche": "luxury-apothecary",
+    "tags": [
+      "warm-cream",
+      "literary-serif",
+      "luxury"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "allbirds",
+    "title": "Allbirds",
+    "url": "https://www.allbirds.com",
+    "category": "ecommerce-consumer",
+    "niche": "sustainable-footwear",
+    "tags": [
+      "clean-dtc",
+      "ecommerce",
+      "light-mode"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "on-running",
+    "title": "On Running",
+    "url": "https://www.on.com",
+    "category": "ecommerce-consumer",
+    "niche": "swiss-sportswear",
+    "tags": [
+      "swiss-design",
+      "editorial-commerce",
+      "athletic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "peak-design",
+    "title": "Peak Design",
+    "url": "https://www.peakdesign.com",
+    "category": "ecommerce-consumer",
+    "niche": "carry-gear",
+    "tags": [
+      "tactile-dtc",
+      "product-detail",
+      "ecommerce"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "bellroy",
+    "title": "Bellroy",
+    "url": "https://bellroy.com",
+    "category": "ecommerce-consumer",
+    "niche": "everyday-carry",
+    "tags": [
+      "warm-dtc",
+      "merchandising",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "analogue",
+    "title": "Analogue",
+    "url": "https://www.analogue.co",
+    "category": "ecommerce-consumer",
+    "niche": "fpga-hardware",
+    "tags": [
+      "austere-hardware",
+      "monochrome",
+      "industrial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "framework",
+    "title": "Framework",
+    "url": "https://frame.work",
+    "category": "ecommerce-consumer",
+    "niche": "modular-laptops",
+    "tags": [
+      "repairable",
+      "technical-dtc",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "brompton",
+    "title": "Brompton",
+    "url": "https://www.brompton.com",
+    "category": "ecommerce-consumer",
+    "niche": "folding-bikes",
+    "tags": [
+      "heritage-engineering",
+      "ecommerce",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cowboy",
+    "title": "Cowboy",
+    "url": "https://cowboy.com",
+    "category": "ecommerce-consumer",
+    "niche": "connected-ebikes",
+    "tags": [
+      "editorial-hardware",
+      "minimal",
+      "european"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "spacex",
+    "title": "SpaceX",
+    "url": "https://www.spacex.com",
+    "category": "aerospace-hardware",
+    "niche": "orbital-launch",
+    "tags": [
+      "dark-mode",
+      "full-bleed",
+      "uppercase-display"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "starlink",
+    "title": "Starlink",
+    "url": "https://www.starlink.com",
+    "category": "aerospace-hardware",
+    "niche": "satellite-internet",
+    "tags": [
+      "dark-mode",
+      "aerospace",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "anduril",
+    "title": "Anduril",
+    "url": "https://www.anduril.com",
+    "category": "aerospace-hardware",
+    "niche": "defense-autonomy",
+    "tags": [
+      "austere-industrial",
+      "monochrome",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "shield-ai",
+    "title": "Shield AI",
+    "url": "https://shield.ai",
+    "category": "aerospace-hardware",
+    "niche": "autonomous-aircraft",
+    "tags": [
+      "dark-mode",
+      "aerospace",
+      "precision"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "zipline",
+    "title": "Zipline",
+    "url": "https://www.flyzipline.com",
+    "category": "aerospace-hardware",
+    "niche": "autonomous-delivery",
+    "tags": [
+      "optimistic-hardware",
+      "clean",
+      "motion"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "boom-supersonic",
+    "title": "Boom Supersonic",
+    "url": "https://boomsupersonic.com",
+    "category": "aerospace-hardware",
+    "niche": "supersonic-aviation",
+    "tags": [
+      "dark-mode",
+      "aviation",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "relativity-space",
+    "title": "Relativity Space",
+    "url": "https://www.relativityspace.com",
+    "category": "aerospace-hardware",
+    "niche": "3d-printed-rockets",
+    "tags": [
+      "dark-mode",
+      "industrial",
+      "aerospace"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "planet-labs",
+    "title": "Planet Labs",
+    "url": "https://www.planet.com",
+    "category": "aerospace-hardware",
+    "niche": "earth-imaging",
+    "tags": [
+      "geospatial",
+      "science",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "skydio",
+    "title": "Skydio",
+    "url": "https://www.skydio.com",
+    "category": "aerospace-hardware",
+    "niche": "autonomous-drones",
+    "tags": [
+      "dark-accents",
+      "hardware",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "dji",
+    "title": "DJI",
+    "url": "https://www.dji.com",
+    "category": "aerospace-hardware",
+    "niche": "camera-drones",
+    "tags": [
+      "product-showcase",
+      "consumer-hardware",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "figure-ai",
+    "title": "Figure",
+    "url": "https://www.figure.ai",
+    "category": "aerospace-hardware",
+    "niche": "humanoid-robotics",
+    "tags": [
+      "minimal-hardware",
+      "futuristic",
+      "monochrome"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "1x-tech",
+    "title": "1X Technologies",
+    "url": "https://www.1x.tech",
+    "category": "aerospace-hardware",
+    "niche": "android-robotics",
+    "tags": [
+      "warm-robotics",
+      "editorial",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "substack",
+    "title": "Substack",
+    "url": "https://substack.com",
+    "category": "media-editorial",
+    "niche": "independent-publishing",
+    "tags": [
+      "literary-serif",
+      "orange-accent",
+      "publishing"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "ghost",
+    "title": "Ghost",
+    "url": "https://ghost.org",
+    "category": "media-editorial",
+    "niche": "creator-publishing",
+    "tags": [
+      "editorial",
+      "high-craft",
+      "open-source"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "the-verge",
+    "title": "The Verge",
+    "url": "https://www.theverge.com",
+    "category": "media-editorial",
+    "niche": "tech-journalism",
+    "tags": [
+      "bold-editorial",
+      "feed-design",
+      "expressive-type"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "wired",
+    "title": "WIRED",
+    "url": "https://www.wired.com",
+    "category": "media-editorial",
+    "niche": "magazine-grid",
+    "tags": [
+      "monochrome-masthead",
+      "magazine",
+      "editorial-grid"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "bloomberg",
+    "title": "Bloomberg",
+    "url": "https://www.bloomberg.com",
+    "category": "media-editorial",
+    "niche": "financial-news",
+    "tags": [
+      "dense-data",
+      "swiss-news",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "monocle",
+    "title": "Monocle",
+    "url": "https://monocle.com",
+    "category": "media-editorial",
+    "niche": "global-affairs-print",
+    "tags": [
+      "print-inspired",
+      "warm-serif",
+      "classic-grid"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "stripe-press",
+    "title": "Stripe Press",
+    "url": "https://press.stripe.com",
+    "category": "media-editorial",
+    "niche": "book-imprint",
+    "tags": [
+      "3d-books",
+      "tactile-editorial",
+      "iconic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "works-in-progress",
+    "title": "Works in Progress",
+    "url": "https://worksinprogress.co",
+    "category": "media-editorial",
+    "niche": "longform-journal",
+    "tags": [
+      "longform-reading",
+      "serif",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "arena",
+    "title": "Are.na",
+    "url": "https://www.are.na",
+    "category": "media-editorial",
+    "niche": "visual-research",
+    "tags": [
+      "brutalist-minimal",
+      "blocks",
+      "quiet-web"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "cosmos",
+    "title": "Cosmos",
+    "url": "https://www.cosmos.so",
+    "category": "media-editorial",
+    "niche": "visual-discovery",
+    "tags": [
+      "dark-editorial",
+      "curation",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "awwwards",
+    "title": "Awwwards",
+    "url": "https://www.awwwards.com",
+    "category": "media-editorial",
+    "niche": "web-design-directory",
+    "tags": [
+      "gallery-grid",
+      "design-showcase",
+      "editorial"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "godly",
+    "title": "Godly",
+    "url": "https://godly.website",
+    "category": "media-editorial",
+    "niche": "web-inspiration",
+    "tags": [
+      "minimal-gallery",
+      "curated",
+      "grid"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "land-book",
+    "title": "Land-book",
+    "url": "https://land-book.com",
+    "category": "media-editorial",
+    "niche": "landing-page-gallery",
+    "tags": [
+      "gallery",
+      "cards",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "layers-to",
+    "title": "Layers",
+    "url": "https://layers.to",
+    "category": "media-editorial",
+    "niche": "designer-community",
+    "tags": [
+      "design-feed",
+      "clean",
+      "modern"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "phantom",
+    "title": "Phantom",
+    "url": "https://phantom.com",
+    "category": "crypto-web3",
+    "niche": "consumer-wallet",
+    "tags": [
+      "friendly-3d",
+      "lavender",
+      "consumer-crypto"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "rainbow",
+    "title": "Rainbow",
+    "url": "https://rainbow.me",
+    "category": "crypto-web3",
+    "niche": "ethereum-wallet",
+    "tags": [
+      "playful",
+      "tactile",
+      "colorful"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "uniswap",
+    "title": "Uniswap",
+    "url": "https://uniswap.org",
+    "category": "crypto-web3",
+    "niche": "defi-protocol",
+    "tags": [
+      "pink-accent",
+      "clean-swap",
+      "web3"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "privy",
+    "title": "Privy",
+    "url": "https://www.privy.io",
+    "category": "crypto-web3",
+    "niche": "embedded-wallets",
+    "tags": [
+      "clean-b2b",
+      "developer",
+      "auth"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "alchemy",
+    "title": "Alchemy",
+    "url": "https://www.alchemy.com",
+    "category": "crypto-web3",
+    "niche": "web3-infra",
+    "tags": [
+      "developer-infra",
+      "blue-accent",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "helius",
+    "title": "Helius",
+    "url": "https://www.helius.dev",
+    "category": "crypto-web3",
+    "niche": "solana-rpc",
+    "tags": [
+      "dark-mode",
+      "orange-accent",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "dynamic",
+    "title": "Dynamic",
+    "url": "https://www.dynamic.xyz",
+    "category": "crypto-web3",
+    "niche": "wallet-auth",
+    "tags": [
+      "clean",
+      "sdk",
+      "modern"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "paradigm",
+    "title": "Paradigm",
+    "url": "https://www.paradigm.xyz",
+    "category": "crypto-web3",
+    "niche": "research-firm",
+    "tags": [
+      "monochrome-research",
+      "green-accent",
+      "minimal"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "optimism",
+    "title": "Optimism",
+    "url": "https://www.optimism.io",
+    "category": "crypto-web3",
+    "niche": "layer2-rollup",
+    "tags": [
+      "red-accent",
+      "optimistic",
+      "clean"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "arbitrum",
+    "title": "Arbitrum",
+    "url": "https://arbitrum.io",
+    "category": "crypto-web3",
+    "niche": "layer2-network",
+    "tags": [
+      "dark-mode",
+      "blue-accent",
+      "ecosystem"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "world-org",
+    "title": "World",
+    "url": "https://world.org",
+    "category": "crypto-web3",
+    "niche": "proof-of-human",
+    "tags": [
+      "hardware-orb",
+      "minimal-consumer",
+      "apple-like"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "farcaster",
+    "title": "Farcaster",
+    "url": "https://www.farcaster.xyz",
+    "category": "crypto-web3",
+    "niche": "social-protocol",
+    "tags": [
+      "purple-accent",
+      "minimal",
+      "protocol"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "oura",
+    "title": "Oura Ring",
+    "url": "https://ouraring.com",
+    "category": "health-lifestyle",
+    "niche": "wearable-health",
+    "tags": [
+      "calm-luxury",
+      "editorial-serif",
+      "biometrics"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "whoop",
+    "title": "WHOOP",
+    "url": "https://www.whoop.com",
+    "category": "health-lifestyle",
+    "niche": "athletic-recovery",
+    "tags": [
+      "dark-performance",
+      "data-viz",
+      "athletic"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "eight-sleep",
+    "title": "Eight Sleep",
+    "url": "https://www.eightsleep.com",
+    "category": "health-lifestyle",
+    "niche": "sleep-fitness",
+    "tags": [
+      "dark-luxury",
+      "clinical-hardware",
+      "dtc"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "function-health",
+    "title": "Function Health",
+    "url": "https://www.functionhealth.com",
+    "category": "health-lifestyle",
+    "niche": "preventive-labs",
+    "tags": [
+      "warm-editorial",
+      "longevity",
+      "serif"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "superpower",
+    "title": "Superpower",
+    "url": "https://superpower.com",
+    "category": "health-lifestyle",
+    "niche": "biomarker-platform",
+    "tags": [
+      "cinematic-health",
+      "modern",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "calm",
+    "title": "Calm",
+    "url": "https://www.calm.com",
+    "category": "health-lifestyle",
+    "niche": "mindfulness",
+    "tags": [
+      "serene-gradients",
+      "consumer",
+      "wellness"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "headspace",
+    "title": "Headspace",
+    "url": "https://www.headspace.com",
+    "category": "health-lifestyle",
+    "niche": "meditation",
+    "tags": [
+      "warm-illustration",
+      "orange-yellow",
+      "friendly"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "strava",
+    "title": "Strava",
+    "url": "https://www.strava.com",
+    "category": "health-lifestyle",
+    "niche": "social-fitness",
+    "tags": [
+      "orange-accent",
+      "athletic",
+      "community"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "peloton",
+    "title": "Peloton",
+    "url": "https://www.onepeloton.com",
+    "category": "health-lifestyle",
+    "niche": "connected-fitness",
+    "tags": [
+      "high-energy",
+      "hardware-dtc",
+      "bold"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "hims",
+    "title": "Hims",
+    "url": "https://www.hims.com",
+    "category": "health-lifestyle",
+    "niche": "telehealth-dtc",
+    "tags": [
+      "warm-neutral",
+      "editorial-dtc",
+      "accessible"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "levels",
+    "title": "Levels",
+    "url": "https://www.levels.com",
+    "category": "health-lifestyle",
+    "niche": "metabolic-health",
+    "tags": [
+      "clean-clinical",
+      "data-cards",
+      "health"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "zoe",
+    "title": "ZOE",
+    "url": "https://zoe.com",
+    "category": "health-lifestyle",
+    "niche": "nutrition-science",
+    "tags": [
+      "yellow-accent",
+      "science-backed",
+      "consumer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "vanta",
+    "title": "Vanta",
+    "url": "https://www.vanta.com",
+    "category": "security-enterprise",
+    "niche": "compliance-automation",
+    "tags": [
+      "warm-enterprise",
+      "purple-accent",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "drata",
+    "title": "Drata",
+    "url": "https://drata.com",
+    "category": "security-enterprise",
+    "niche": "trust-compliance",
+    "tags": [
+      "enterprise",
+      "security",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "wiz",
+    "title": "Wiz",
+    "url": "https://www.wiz.io",
+    "category": "security-enterprise",
+    "niche": "cloud-security",
+    "tags": [
+      "blue-illustration",
+      "enterprise",
+      "cyber"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "1password",
+    "title": "1Password",
+    "url": "https://1password.com",
+    "category": "security-enterprise",
+    "niche": "password-access",
+    "tags": [
+      "trustworthy",
+      "blue-accent",
+      "consumer-b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "workos",
+    "title": "WorkOS",
+    "url": "https://workos.com",
+    "category": "security-enterprise",
+    "niche": "enterprise-readiness",
+    "tags": [
+      "developer-craft",
+      "blueprint",
+      "precision"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "stytch",
+    "title": "Stytch",
+    "url": "https://stytch.com",
+    "category": "security-enterprise",
+    "niche": "identity-api",
+    "tags": [
+      "developer-auth",
+      "clean",
+      "b2b"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "okta",
+    "title": "Okta",
+    "url": "https://www.okta.com",
+    "category": "security-enterprise",
+    "niche": "enterprise-iam",
+    "tags": [
+      "enterprise",
+      "corporate",
+      "identity"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "crowdstrike",
+    "title": "CrowdStrike",
+    "url": "https://www.crowdstrike.com",
+    "category": "security-enterprise",
+    "niche": "endpoint-cyber",
+    "tags": [
+      "dark-red",
+      "cybersecurity",
+      "enterprise"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "snyk",
+    "title": "Snyk",
+    "url": "https://snyk.io",
+    "category": "security-enterprise",
+    "niche": "developer-security",
+    "tags": [
+      "purple-dark",
+      "devsecops",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "chainguard",
+    "title": "Chainguard",
+    "url": "https://www.chainguard.dev",
+    "category": "security-enterprise",
+    "niche": "container-security",
+    "tags": [
+      "modern-b2b",
+      "clean",
+      "open-source"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "clickhouse",
+    "title": "ClickHouse",
+    "url": "https://clickhouse.com",
+    "category": "data-analytics",
+    "niche": "olap-database",
+    "tags": [
+      "dark-mode",
+      "electric-yellow",
+      "high-contrast"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "snowflake",
+    "title": "Snowflake",
+    "url": "https://www.snowflake.com",
+    "category": "data-analytics",
+    "niche": "data-cloud",
+    "tags": [
+      "cyan-blue",
+      "enterprise",
+      "cloud"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "databricks",
+    "title": "Databricks",
+    "url": "https://www.databricks.com",
+    "category": "data-analytics",
+    "niche": "lakehouse-ai",
+    "tags": [
+      "red-orange",
+      "enterprise",
+      "data"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "motherduck",
+    "title": "MotherDuck",
+    "url": "https://motherduck.com",
+    "category": "data-analytics",
+    "niche": "serverless-duckdb",
+    "tags": [
+      "playful-retro",
+      "yellow-teal",
+      "developer-data"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "hex",
+    "title": "Hex",
+    "url": "https://hex.tech",
+    "category": "data-analytics",
+    "niche": "collaborative-notebooks",
+    "tags": [
+      "rose-dark",
+      "editorial-b2b",
+      "analytics"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "observable",
+    "title": "Observable",
+    "url": "https://observablehq.com",
+    "category": "data-analytics",
+    "niche": "data-apps",
+    "tags": [
+      "data-viz",
+      "clean",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "metabase",
+    "title": "Metabase",
+    "url": "https://www.metabase.com",
+    "category": "data-analytics",
+    "niche": "open-source-bi",
+    "tags": [
+      "friendly-blue",
+      "charts",
+      "saas"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "tinybird",
+    "title": "Tinybird",
+    "url": "https://www.tinybird.co",
+    "category": "data-analytics",
+    "niche": "realtime-analytics-api",
+    "tags": [
+      "dark-mode",
+      "emerald",
+      "developer"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "amplitude",
+    "title": "Amplitude",
+    "url": "https://amplitude.com",
+    "category": "data-analytics",
+    "niche": "digital-analytics",
+    "tags": [
+      "enterprise-saas",
+      "blue-accent",
+      "product"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "mixpanel",
+    "title": "Mixpanel",
+    "url": "https://mixpanel.com",
+    "category": "data-analytics",
+    "niche": "event-analytics",
+    "tags": [
+      "purple-dark",
+      "modern-saas",
+      "metrics"
+    ],
+    "origin": "v1-test"
+  },
+  {
+    "slug": "planetscale",
+    "title": "PlanetScale",
+    "url": "https://planetscale.com",
+    "category": "devtools",
+    "niche": "mysql-cloud",
+    "tags": [
+      "devtools",
+      "mysql-cloud"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "digitalocean",
+    "title": "DigitalOcean",
+    "url": "https://www.digitalocean.com",
+    "category": "devtools",
+    "niche": "developer-cloud",
+    "tags": [
+      "devtools",
+      "developer-cloud"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "heroku",
+    "title": "Heroku",
+    "url": "https://www.heroku.com",
+    "category": "devtools",
+    "niche": "paas",
+    "tags": [
+      "devtools",
+      "paas"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "netlify",
+    "title": "Netlify",
+    "url": "https://www.netlify.com",
+    "category": "devtools",
+    "niche": "web-platform",
+    "tags": [
+      "devtools",
+      "web-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "deno",
+    "title": "Deno",
+    "url": "https://deno.com",
+    "category": "devtools",
+    "niche": "js-runtime",
+    "tags": [
+      "devtools",
+      "js-runtime"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bun",
+    "title": "Bun",
+    "url": "https://bun.sh",
+    "category": "devtools",
+    "niche": "js-runtime",
+    "tags": [
+      "devtools",
+      "js-runtime"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "astro",
+    "title": "Astro",
+    "url": "https://astro.build",
+    "category": "devtools",
+    "niche": "web-framework",
+    "tags": [
+      "devtools",
+      "web-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "next-js",
+    "title": "Next.js",
+    "url": "https://nextjs.org",
+    "category": "devtools",
+    "niche": "react-framework",
+    "tags": [
+      "devtools",
+      "react-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nuxt",
+    "title": "Nuxt",
+    "url": "https://nuxt.com",
+    "category": "devtools",
+    "niche": "vue-framework",
+    "tags": [
+      "devtools",
+      "vue-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "svelte",
+    "title": "Svelte",
+    "url": "https://svelte.dev",
+    "category": "devtools",
+    "niche": "ui-framework",
+    "tags": [
+      "devtools",
+      "ui-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "remix",
+    "title": "Remix",
+    "url": "https://remix.run",
+    "category": "devtools",
+    "niche": "web-framework",
+    "tags": [
+      "devtools",
+      "web-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tailwind-css",
+    "title": "Tailwind CSS",
+    "url": "https://tailwindcss.com",
+    "category": "devtools",
+    "niche": "css-framework",
+    "tags": [
+      "devtools",
+      "css-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "radix-ui",
+    "title": "Radix UI",
+    "url": "https://www.radix-ui.com",
+    "category": "devtools",
+    "niche": "ui-primitives",
+    "tags": [
+      "devtools",
+      "ui-primitives"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "shadcn-ui",
+    "title": "shadcn/ui",
+    "url": "https://ui.shadcn.com",
+    "category": "devtools",
+    "niche": "component-registry",
+    "tags": [
+      "devtools",
+      "component-registry"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "motion",
+    "title": "Motion",
+    "url": "https://motion.dev",
+    "category": "devtools",
+    "niche": "animation-lib",
+    "tags": [
+      "devtools",
+      "animation-lib"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gsap",
+    "title": "GSAP",
+    "url": "https://gsap.com",
+    "category": "devtools",
+    "niche": "animation-engine",
+    "tags": [
+      "devtools",
+      "animation-engine"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "three-js",
+    "title": "Three.js",
+    "url": "https://threejs.org",
+    "category": "devtools",
+    "niche": "webgl-engine",
+    "tags": [
+      "devtools",
+      "webgl-engine"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "spline",
+    "title": "Spline",
+    "url": "https://spline.design",
+    "category": "devtools",
+    "niche": "3d-web-tool",
+    "tags": [
+      "devtools",
+      "3d-web-tool"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rive",
+    "title": "Rive",
+    "url": "https://rive.app",
+    "category": "devtools",
+    "niche": "interactive-animation",
+    "tags": [
+      "devtools",
+      "interactive-animation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lottiefiles",
+    "title": "LottieFiles",
+    "url": "https://lottiefiles.com",
+    "category": "devtools",
+    "niche": "motion-assets",
+    "tags": [
+      "devtools",
+      "motion-assets"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "storybook",
+    "title": "Storybook",
+    "url": "https://storybook.js.org",
+    "category": "devtools",
+    "niche": "ui-workshop",
+    "tags": [
+      "devtools",
+      "ui-workshop"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "chromatic",
+    "title": "Chromatic",
+    "url": "https://www.chromatic.com",
+    "category": "devtools",
+    "niche": "visual-testing",
+    "tags": [
+      "devtools",
+      "visual-testing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "playwright",
+    "title": "Playwright",
+    "url": "https://playwright.dev",
+    "category": "devtools",
+    "niche": "browser-testing",
+    "tags": [
+      "devtools",
+      "browser-testing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "vitest",
+    "title": "Vitest",
+    "url": "https://vitest.dev",
+    "category": "devtools",
+    "niche": "test-runner",
+    "tags": [
+      "devtools",
+      "test-runner"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "vite",
+    "title": "Vite",
+    "url": "https://vite.dev",
+    "category": "devtools",
+    "niche": "build-tool",
+    "tags": [
+      "devtools",
+      "build-tool"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "turborepo",
+    "title": "Turborepo",
+    "url": "https://turbo.build",
+    "category": "devtools",
+    "niche": "monorepo-build",
+    "tags": [
+      "devtools",
+      "monorepo-build"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "biome",
+    "title": "Biome",
+    "url": "https://biomejs.dev",
+    "category": "devtools",
+    "niche": "linter-formatter",
+    "tags": [
+      "devtools",
+      "linter-formatter"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "oxide-computer",
+    "title": "Oxide Computer",
+    "url": "https://oxide.computer",
+    "category": "devtools",
+    "niche": "rack-hardware",
+    "tags": [
+      "devtools",
+      "rack-hardware"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "modal",
+    "title": "Modal",
+    "url": "https://modal.com",
+    "category": "devtools",
+    "niche": "serverless-gpu",
+    "tags": [
+      "devtools",
+      "serverless-gpu"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "replicate",
+    "title": "Replicate",
+    "url": "https://replicate.com",
+    "category": "devtools",
+    "niche": "ml-api",
+    "tags": [
+      "devtools",
+      "ml-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fal-ai",
+    "title": "Fal.ai",
+    "url": "https://fal.ai",
+    "category": "devtools",
+    "niche": "generative-media-api",
+    "tags": [
+      "devtools",
+      "generative-media-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "liveblocks",
+    "title": "Liveblocks",
+    "url": "https://liveblocks.io",
+    "category": "devtools",
+    "niche": "realtime-collab",
+    "tags": [
+      "devtools",
+      "realtime-collab"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "partykit",
+    "title": "PartyKit",
+    "url": "https://www.partykit.io",
+    "category": "devtools",
+    "niche": "edge-multiplayer",
+    "tags": [
+      "devtools",
+      "edge-multiplayer"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "convex",
+    "title": "Convex",
+    "url": "https://www.convex.dev",
+    "category": "devtools",
+    "niche": "reactive-backend",
+    "tags": [
+      "devtools",
+      "reactive-backend"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "appwrite",
+    "title": "Appwrite",
+    "url": "https://appwrite.io",
+    "category": "devtools",
+    "niche": "open-source-baas",
+    "tags": [
+      "devtools",
+      "open-source-baas"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pocketbase",
+    "title": "PocketBase",
+    "url": "https://pocketbase.io",
+    "category": "devtools",
+    "niche": "single-file-backend",
+    "tags": [
+      "devtools",
+      "single-file-backend"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "xata",
+    "title": "Xata",
+    "url": "https://xata.io",
+    "category": "devtools",
+    "niche": "serverless-postgres",
+    "tags": [
+      "devtools",
+      "serverless-postgres"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "drizzle-orm",
+    "title": "Drizzle ORM",
+    "url": "https://orm.drizzle.team",
+    "category": "devtools",
+    "niche": "typescript-orm",
+    "tags": [
+      "devtools",
+      "typescript-orm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "trpc",
+    "title": "tRPC",
+    "url": "https://trpc.io",
+    "category": "devtools",
+    "niche": "typesafe-api",
+    "tags": [
+      "devtools",
+      "typesafe-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "stainless",
+    "title": "Stainless",
+    "url": "https://www.stainless.com",
+    "category": "devtools",
+    "niche": "sdk-generator",
+    "tags": [
+      "devtools",
+      "sdk-generator"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fern",
+    "title": "Fern",
+    "url": "https://buildwithfern.com",
+    "category": "devtools",
+    "niche": "api-docs-sdks",
+    "tags": [
+      "devtools",
+      "api-docs-sdks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "scalar",
+    "title": "Scalar",
+    "url": "https://scalar.com",
+    "category": "devtools",
+    "niche": "openapi-docs",
+    "tags": [
+      "devtools",
+      "openapi-docs"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "readme",
+    "title": "ReadMe",
+    "url": "https://readme.com",
+    "category": "devtools",
+    "niche": "developer-hub",
+    "tags": [
+      "devtools",
+      "developer-hub"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "algolia",
+    "title": "Algolia",
+    "url": "https://www.algolia.com",
+    "category": "devtools",
+    "niche": "search-api",
+    "tags": [
+      "devtools",
+      "search-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "meilisearch",
+    "title": "Meilisearch",
+    "url": "https://www.meilisearch.com",
+    "category": "devtools",
+    "niche": "open-source-search",
+    "tags": [
+      "devtools",
+      "open-source-search"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "typesense",
+    "title": "Typesense",
+    "url": "https://typesense.org",
+    "category": "devtools",
+    "niche": "fast-search",
+    "tags": [
+      "devtools",
+      "fast-search"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "launchdarkly",
+    "title": "LaunchDarkly",
+    "url": "https://launchdarkly.com",
+    "category": "devtools",
+    "niche": "feature-flags",
+    "tags": [
+      "devtools",
+      "feature-flags"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "statsig",
+    "title": "Statsig",
+    "url": "https://www.statsig.com",
+    "category": "devtools",
+    "niche": "experimentation",
+    "tags": [
+      "devtools",
+      "experimentation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "better-stack",
+    "title": "Better Stack",
+    "url": "https://betterstack.com",
+    "category": "devtools",
+    "niche": "uptime-logs",
+    "tags": [
+      "devtools",
+      "uptime-logs"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "axiom",
+    "title": "Axiom",
+    "url": "https://axiom.co",
+    "category": "devtools",
+    "niche": "log-management",
+    "tags": [
+      "devtools",
+      "log-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "honeycomb",
+    "title": "Honeycomb",
+    "url": "https://www.honeycomb.io",
+    "category": "devtools",
+    "niche": "observability",
+    "tags": [
+      "devtools",
+      "observability"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "grafana",
+    "title": "Grafana",
+    "url": "https://grafana.com",
+    "category": "devtools",
+    "niche": "dashboards-metrics",
+    "tags": [
+      "devtools",
+      "dashboards-metrics"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "datadog",
+    "title": "Datadog",
+    "url": "https://www.datadoghq.com",
+    "category": "devtools",
+    "niche": "cloud-monitoring",
+    "tags": [
+      "devtools",
+      "cloud-monitoring"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pagerduty",
+    "title": "PagerDuty",
+    "url": "https://www.pagerduty.com",
+    "category": "devtools",
+    "niche": "incident-response",
+    "tags": [
+      "devtools",
+      "incident-response"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "incident-io",
+    "title": "Incident.io",
+    "url": "https://incident.io",
+    "category": "devtools",
+    "niche": "incident-management",
+    "tags": [
+      "devtools",
+      "incident-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "depot",
+    "title": "Depot",
+    "url": "https://depot.dev",
+    "category": "devtools",
+    "niche": "docker-builds",
+    "tags": [
+      "devtools",
+      "docker-builds"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "earthly",
+    "title": "Earthly",
+    "url": "https://earthly.dev",
+    "category": "devtools",
+    "niche": "ci-builds",
+    "tags": [
+      "devtools",
+      "ci-builds"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "buildkite",
+    "title": "Buildkite",
+    "url": "https://buildkite.com",
+    "category": "devtools",
+    "niche": "ci-cd",
+    "tags": [
+      "devtools",
+      "ci-cd"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "circleci",
+    "title": "CircleCI",
+    "url": "https://circleci.com",
+    "category": "devtools",
+    "niche": "ci-cd",
+    "tags": [
+      "devtools",
+      "ci-cd"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "temporal",
+    "title": "Temporal",
+    "url": "https://temporal.io",
+    "category": "devtools",
+    "niche": "durable-execution",
+    "tags": [
+      "devtools",
+      "durable-execution"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "twilio",
+    "title": "Twilio",
+    "url": "https://www.twilio.com",
+    "category": "devtools",
+    "niche": "comms-api",
+    "tags": [
+      "devtools",
+      "comms-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "postmark",
+    "title": "Postmark",
+    "url": "https://postmarkapp.com",
+    "category": "devtools",
+    "niche": "transactional-email",
+    "tags": [
+      "devtools",
+      "transactional-email"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "loops",
+    "title": "Loops",
+    "url": "https://loops.so",
+    "category": "devtools",
+    "niche": "saas-email",
+    "tags": [
+      "devtools",
+      "saas-email"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "customer-io",
+    "title": "Customer.io",
+    "url": "https://customer.io",
+    "category": "devtools",
+    "niche": "messaging-automation",
+    "tags": [
+      "devtools",
+      "messaging-automation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mux",
+    "title": "Mux",
+    "url": "https://www.mux.com",
+    "category": "devtools",
+    "niche": "video-api",
+    "tags": [
+      "devtools",
+      "video-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "livekit",
+    "title": "LiveKit",
+    "url": "https://livekit.io",
+    "category": "devtools",
+    "niche": "webrtc-ai",
+    "tags": [
+      "devtools",
+      "webrtc-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "daily",
+    "title": "Daily",
+    "url": "https://www.daily.co",
+    "category": "devtools",
+    "niche": "realtime-video",
+    "tags": [
+      "devtools",
+      "realtime-video"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cloudsmith",
+    "title": "Cloudsmith",
+    "url": "https://cloudsmith.com",
+    "category": "devtools",
+    "niche": "artifact-management",
+    "tags": [
+      "devtools",
+      "artifact-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "midjourney",
+    "title": "Midjourney",
+    "url": "https://www.midjourney.com",
+    "category": "ai",
+    "niche": "image-generation",
+    "tags": [
+      "ai",
+      "image-generation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "black-forest-labs",
+    "title": "Black Forest Labs",
+    "url": "https://bfl.ai",
+    "category": "ai",
+    "niche": "flux-models",
+    "tags": [
+      "ai",
+      "flux-models"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ideogram",
+    "title": "Ideogram",
+    "url": "https://ideogram.ai",
+    "category": "ai",
+    "niche": "typography-image-ai",
+    "tags": [
+      "ai",
+      "typography-image-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "krea-ai",
+    "title": "Krea AI",
+    "url": "https://www.krea.ai",
+    "category": "ai",
+    "niche": "realtime-creative-ai",
+    "tags": [
+      "ai",
+      "realtime-creative-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pika",
+    "title": "Pika",
+    "url": "https://pika.art",
+    "category": "ai",
+    "niche": "video-generation",
+    "tags": [
+      "ai",
+      "video-generation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "heygen",
+    "title": "HeyGen",
+    "url": "https://www.heygen.com",
+    "category": "ai",
+    "niche": "ai-video-avatars",
+    "tags": [
+      "ai",
+      "ai-video-avatars"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "synthesia",
+    "title": "Synthesia",
+    "url": "https://www.synthesia.io",
+    "category": "ai",
+    "niche": "enterprise-video-ai",
+    "tags": [
+      "ai",
+      "enterprise-video-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "descript",
+    "title": "Descript",
+    "url": "https://www.descript.com",
+    "category": "ai",
+    "niche": "ai-video-editor",
+    "tags": [
+      "ai",
+      "ai-video-editor"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "udio",
+    "title": "Udio",
+    "url": "https://www.udio.com",
+    "category": "ai",
+    "niche": "ai-music",
+    "tags": [
+      "ai",
+      "ai-music"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cartesia",
+    "title": "Cartesia",
+    "url": "https://cartesia.ai",
+    "category": "ai",
+    "niche": "sonic-voice-ai",
+    "tags": [
+      "ai",
+      "sonic-voice-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "deepgram",
+    "title": "Deepgram",
+    "url": "https://deepgram.com",
+    "category": "ai",
+    "niche": "speech-api",
+    "tags": [
+      "ai",
+      "speech-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "assemblyai",
+    "title": "AssemblyAI",
+    "url": "https://www.assemblyai.com",
+    "category": "ai",
+    "niche": "speech-to-text",
+    "tags": [
+      "ai",
+      "speech-to-text"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "langchain",
+    "title": "LangChain",
+    "url": "https://www.langchain.com",
+    "category": "ai",
+    "niche": "agent-framework",
+    "tags": [
+      "ai",
+      "agent-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "llamaindex",
+    "title": "LlamaIndex",
+    "url": "https://www.llamaindex.ai",
+    "category": "ai",
+    "niche": "rag-framework",
+    "tags": [
+      "ai",
+      "rag-framework"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "weights-biases",
+    "title": "Weights & Biases",
+    "url": "https://wandb.ai",
+    "category": "ai",
+    "niche": "ml-ops",
+    "tags": [
+      "ai",
+      "ml-ops"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "braintrust",
+    "title": "Braintrust",
+    "url": "https://www.braintrust.dev",
+    "category": "ai",
+    "niche": "ai-evals",
+    "tags": [
+      "ai",
+      "ai-evals"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "langfuse",
+    "title": "Langfuse",
+    "url": "https://langfuse.com",
+    "category": "ai",
+    "niche": "llm-observability",
+    "tags": [
+      "ai",
+      "llm-observability"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "helicone",
+    "title": "Helicone",
+    "url": "https://www.helicone.ai",
+    "category": "ai",
+    "niche": "llm-gateway",
+    "tags": [
+      "ai",
+      "llm-gateway"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "openrouter",
+    "title": "OpenRouter",
+    "url": "https://openrouter.ai",
+    "category": "ai",
+    "niche": "model-router",
+    "tags": [
+      "ai",
+      "model-router"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "baseten",
+    "title": "Baseten",
+    "url": "https://www.baseten.co",
+    "category": "ai",
+    "niche": "model-inference",
+    "tags": [
+      "ai",
+      "model-inference"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "anyscale",
+    "title": "Anyscale",
+    "url": "https://www.anyscale.com",
+    "category": "ai",
+    "niche": "ray-compute",
+    "tags": [
+      "ai",
+      "ray-compute"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "coreweave",
+    "title": "CoreWeave",
+    "url": "https://www.coreweave.com",
+    "category": "ai",
+    "niche": "ai-cloud",
+    "tags": [
+      "ai",
+      "ai-cloud"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lambda-labs",
+    "title": "Lambda Labs",
+    "url": "https://lambda.ai",
+    "category": "ai",
+    "niche": "gpu-cloud",
+    "tags": [
+      "ai",
+      "gpu-cloud"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cerebras",
+    "title": "Cerebras",
+    "url": "https://www.cerebras.ai",
+    "category": "ai",
+    "niche": "wafer-scale-ai",
+    "tags": [
+      "ai",
+      "wafer-scale-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "deepl",
+    "title": "DeepL",
+    "url": "https://www.deepl.com",
+    "category": "ai",
+    "niche": "ai-translation",
+    "tags": [
+      "ai",
+      "ai-translation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "glean",
+    "title": "Glean",
+    "url": "https://www.glean.com",
+    "category": "ai",
+    "niche": "enterprise-search-ai",
+    "tags": [
+      "ai",
+      "enterprise-search-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "hebbia",
+    "title": "Hebbia",
+    "url": "https://www.hebbia.ai",
+    "category": "ai",
+    "niche": "finance-ai",
+    "tags": [
+      "ai",
+      "finance-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "decagon",
+    "title": "Decagon",
+    "url": "https://decagon.ai",
+    "category": "ai",
+    "niche": "support-agents",
+    "tags": [
+      "ai",
+      "support-agents"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cognition-devin",
+    "title": "Cognition (Devin)",
+    "url": "https://cognition.ai",
+    "category": "ai",
+    "niche": "ai-software-engineer",
+    "tags": [
+      "ai",
+      "ai-software-engineer"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "windsurf",
+    "title": "Windsurf",
+    "url": "https://windsurf.com",
+    "category": "ai",
+    "niche": "agentic-ide",
+    "tags": [
+      "ai",
+      "agentic-ide"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bolt-new",
+    "title": "Bolt.new",
+    "url": "https://bolt.new",
+    "category": "ai",
+    "niche": "browser-ai-builder",
+    "tags": [
+      "ai",
+      "browser-ai-builder"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lovable",
+    "title": "Lovable",
+    "url": "https://lovable.dev",
+    "category": "ai",
+    "niche": "ai-app-builder",
+    "tags": [
+      "ai",
+      "ai-app-builder"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "magic-patterns",
+    "title": "Magic Patterns",
+    "url": "https://www.magicpatterns.com",
+    "category": "ai",
+    "niche": "ai-ui-prototyping",
+    "tags": [
+      "ai",
+      "ai-ui-prototyping"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "exa-ai",
+    "title": "Exa AI",
+    "url": "https://exa.ai",
+    "category": "ai",
+    "niche": "ai-web-search",
+    "tags": [
+      "ai",
+      "ai-web-search"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tavily",
+    "title": "Tavily",
+    "url": "https://tavily.com",
+    "category": "ai",
+    "niche": "agent-search-api",
+    "tags": [
+      "ai",
+      "agent-search-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "firecrawl",
+    "title": "Firecrawl",
+    "url": "https://www.firecrawl.dev",
+    "category": "ai",
+    "niche": "web-data-api",
+    "tags": [
+      "ai",
+      "web-data-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "browserbase",
+    "title": "Browserbase",
+    "url": "https://www.browserbase.com",
+    "category": "ai",
+    "niche": "headless-browser-cloud",
+    "tags": [
+      "ai",
+      "headless-browser-cloud"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "e2b",
+    "title": "E2B",
+    "url": "https://e2b.dev",
+    "category": "ai",
+    "niche": "agent-sandboxes",
+    "tags": [
+      "ai",
+      "agent-sandboxes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pinecone",
+    "title": "Pinecone",
+    "url": "https://www.pinecone.io",
+    "category": "ai",
+    "niche": "vector-database",
+    "tags": [
+      "ai",
+      "vector-database"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "qdrant",
+    "title": "Qdrant",
+    "url": "https://qdrant.tech",
+    "category": "ai",
+    "niche": "rust-vector-db",
+    "tags": [
+      "ai",
+      "rust-vector-db"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "weaviate",
+    "title": "Weaviate",
+    "url": "https://weaviate.io",
+    "category": "ai",
+    "niche": "ai-database",
+    "tags": [
+      "ai",
+      "ai-database"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "chroma",
+    "title": "Chroma",
+    "url": "https://www.trychroma.com",
+    "category": "ai",
+    "niche": "open-source-embeddings",
+    "tags": [
+      "ai",
+      "open-source-embeddings"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unstructured",
+    "title": "Unstructured",
+    "url": "https://unstructured.io",
+    "category": "ai",
+    "niche": "document-etl",
+    "tags": [
+      "ai",
+      "document-etl"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "contextual-ai",
+    "title": "Contextual AI",
+    "url": "https://contextual.ai",
+    "category": "ai",
+    "niche": "enterprise-rag",
+    "tags": [
+      "ai",
+      "enterprise-rag"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "poolside",
+    "title": "Poolside",
+    "url": "https://poolside.ai",
+    "category": "ai",
+    "niche": "code-foundation-models",
+    "tags": [
+      "ai",
+      "code-foundation-models"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "square",
+    "title": "Square",
+    "url": "https://squareup.com",
+    "category": "fintech",
+    "niche": "pos-commerce",
+    "tags": [
+      "fintech",
+      "pos-commerce"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cash-app",
+    "title": "Cash App",
+    "url": "https://cash.app",
+    "category": "fintech",
+    "niche": "consumer-finance",
+    "tags": [
+      "fintech",
+      "consumer-finance"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "paypal",
+    "title": "PayPal",
+    "url": "https://www.paypal.com",
+    "category": "fintech",
+    "niche": "digital-payments",
+    "tags": [
+      "fintech",
+      "digital-payments"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "venmo",
+    "title": "Venmo",
+    "url": "https://venmo.com",
+    "category": "fintech",
+    "niche": "p2p-payments",
+    "tags": [
+      "fintech",
+      "p2p-payments"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "chime",
+    "title": "Chime",
+    "url": "https://www.chime.com",
+    "category": "fintech",
+    "niche": "consumer-neobank",
+    "tags": [
+      "fintech",
+      "consumer-neobank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sofi",
+    "title": "SoFi",
+    "url": "https://www.sofi.com",
+    "category": "fintech",
+    "niche": "digital-banking",
+    "tags": [
+      "fintech",
+      "digital-banking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "wealthfront",
+    "title": "Wealthfront",
+    "url": "https://www.wealthfront.com",
+    "category": "fintech",
+    "niche": "automated-investing",
+    "tags": [
+      "fintech",
+      "automated-investing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "betterment",
+    "title": "Betterment",
+    "url": "https://www.betterment.com",
+    "category": "fintech",
+    "niche": "robo-advisor",
+    "tags": [
+      "fintech",
+      "robo-advisor"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "public-com",
+    "title": "Public.com",
+    "url": "https://public.com",
+    "category": "fintech",
+    "niche": "investing-platform",
+    "tags": [
+      "fintech",
+      "investing-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "monarch-money",
+    "title": "Monarch Money",
+    "url": "https://www.monarchmoney.com",
+    "category": "fintech",
+    "niche": "personal-finance",
+    "tags": [
+      "fintech",
+      "personal-finance"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "copilot-money",
+    "title": "Copilot Money",
+    "url": "https://copilot.money",
+    "category": "fintech",
+    "niche": "apple-finance-app",
+    "tags": [
+      "fintech",
+      "apple-finance-app"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ynab",
+    "title": "YNAB",
+    "url": "https://www.ynab.com",
+    "category": "fintech",
+    "niche": "budgeting",
+    "tags": [
+      "fintech",
+      "budgeting"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nubank",
+    "title": "Nubank",
+    "url": "https://nubank.com.br",
+    "category": "fintech",
+    "niche": "latam-neobank",
+    "tags": [
+      "fintech",
+      "latam-neobank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "n26",
+    "title": "N26",
+    "url": "https://n26.com",
+    "category": "fintech",
+    "niche": "european-neobank",
+    "tags": [
+      "fintech",
+      "european-neobank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "starling-bank",
+    "title": "Starling Bank",
+    "url": "https://www.starlingbank.com",
+    "category": "fintech",
+    "niche": "uk-digital-bank",
+    "tags": [
+      "fintech",
+      "uk-digital-bank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "qonto",
+    "title": "Qonto",
+    "url": "https://qonto.com",
+    "category": "fintech",
+    "niche": "european-smb-bank",
+    "tags": [
+      "fintech",
+      "european-smb-bank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pennylane",
+    "title": "Pennylane",
+    "url": "https://www.pennylane.com",
+    "category": "fintech",
+    "niche": "accounting-os",
+    "tags": [
+      "fintech",
+      "accounting-os"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "puzzle",
+    "title": "Puzzle",
+    "url": "https://puzzle.io",
+    "category": "fintech",
+    "niche": "startup-accounting",
+    "tags": [
+      "fintech",
+      "startup-accounting"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pilot",
+    "title": "Pilot",
+    "url": "https://pilot.com",
+    "category": "fintech",
+    "niche": "startup-bookkeeping",
+    "tags": [
+      "fintech",
+      "startup-bookkeeping"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pulley",
+    "title": "Pulley",
+    "url": "https://pulley.com",
+    "category": "fintech",
+    "niche": "cap-table",
+    "tags": [
+      "fintech",
+      "cap-table"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "angellist",
+    "title": "AngelList",
+    "url": "https://www.angellist.com",
+    "category": "fintech",
+    "niche": "venture-infra",
+    "tags": [
+      "fintech",
+      "venture-infra"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "juniper-square",
+    "title": "Juniper Square",
+    "url": "https://www.junipersquare.com",
+    "category": "fintech",
+    "niche": "fund-ops",
+    "tags": [
+      "fintech",
+      "fund-ops"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rho",
+    "title": "Rho",
+    "url": "https://www.rho.co",
+    "category": "fintech",
+    "niche": "corporate-banking",
+    "tags": [
+      "fintech",
+      "corporate-banking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "slash",
+    "title": "Slash",
+    "url": "https://www.slash.com",
+    "category": "fintech",
+    "niche": "business-banking",
+    "tags": [
+      "fintech",
+      "business-banking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "modern-treasury",
+    "title": "Modern Treasury",
+    "url": "https://www.moderntreasury.com",
+    "category": "fintech",
+    "niche": "payment-ops",
+    "tags": [
+      "fintech",
+      "payment-ops"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lithic",
+    "title": "Lithic",
+    "url": "https://www.lithic.com",
+    "category": "fintech",
+    "niche": "card-issuing-api",
+    "tags": [
+      "fintech",
+      "card-issuing-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "marqeta",
+    "title": "Marqeta",
+    "url": "https://www.marqeta.com",
+    "category": "fintech",
+    "niche": "card-issuing",
+    "tags": [
+      "fintech",
+      "card-issuing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unit",
+    "title": "Unit",
+    "url": "https://www.unit.co",
+    "category": "fintech",
+    "niche": "embedded-banking",
+    "tags": [
+      "fintech",
+      "embedded-banking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "increase",
+    "title": "Increase",
+    "url": "https://increase.com",
+    "category": "fintech",
+    "niche": "banking-api",
+    "tags": [
+      "fintech",
+      "banking-api"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "column",
+    "title": "Column",
+    "url": "https://column.com",
+    "category": "fintech",
+    "niche": "developer-bank",
+    "tags": [
+      "fintech",
+      "developer-bank"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "orb",
+    "title": "Orb",
+    "url": "https://www.withorb.com",
+    "category": "fintech",
+    "niche": "usage-billing",
+    "tags": [
+      "fintech",
+      "usage-billing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "metronome",
+    "title": "Metronome",
+    "url": "https://metronome.com",
+    "category": "fintech",
+    "niche": "usage-billing",
+    "tags": [
+      "fintech",
+      "usage-billing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lago",
+    "title": "Lago",
+    "url": "https://www.getlago.com",
+    "category": "fintech",
+    "niche": "open-source-billing",
+    "tags": [
+      "fintech",
+      "open-source-billing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "revenuecat",
+    "title": "RevenueCat",
+    "url": "https://www.revenuecat.com",
+    "category": "fintech",
+    "niche": "mobile-subscriptions",
+    "tags": [
+      "fintech",
+      "mobile-subscriptions"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "recurly",
+    "title": "Recurly",
+    "url": "https://recurly.com",
+    "category": "fintech",
+    "niche": "subscription-billing",
+    "tags": [
+      "fintech",
+      "subscription-billing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "chargebee",
+    "title": "Chargebee",
+    "url": "https://www.chargebee.com",
+    "category": "fintech",
+    "niche": "revenue-ops",
+    "tags": [
+      "fintech",
+      "revenue-ops"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sardine",
+    "title": "Sardine",
+    "url": "https://www.sardine.ai",
+    "category": "fintech",
+    "niche": "fraud-prevention",
+    "tags": [
+      "fintech",
+      "fraud-prevention"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "persona",
+    "title": "Persona",
+    "url": "https://withpersona.com",
+    "category": "fintech",
+    "niche": "identity-verification",
+    "tags": [
+      "fintech",
+      "identity-verification"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "alloy",
+    "title": "Alloy",
+    "url": "https://www.alloy.com",
+    "category": "fintech",
+    "niche": "identity-risk",
+    "tags": [
+      "fintech",
+      "identity-risk"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "vouch",
+    "title": "Vouch",
+    "url": "https://www.vouch.us",
+    "category": "fintech",
+    "niche": "startup-insurance",
+    "tags": [
+      "fintech",
+      "startup-insurance"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "asana",
+    "title": "Asana",
+    "url": "https://asana.com",
+    "category": "productivity",
+    "niche": "work-management",
+    "tags": [
+      "productivity",
+      "work-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "monday-com",
+    "title": "Monday.com",
+    "url": "https://monday.com",
+    "category": "productivity",
+    "niche": "work-os",
+    "tags": [
+      "productivity",
+      "work-os"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "clickup",
+    "title": "ClickUp",
+    "url": "https://clickup.com",
+    "category": "productivity",
+    "niche": "all-in-one-tasks",
+    "tags": [
+      "productivity",
+      "all-in-one-tasks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "trello",
+    "title": "Trello",
+    "url": "https://trello.com",
+    "category": "productivity",
+    "niche": "kanban-boards",
+    "tags": [
+      "productivity",
+      "kanban-boards"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "basecamp",
+    "title": "Basecamp",
+    "url": "https://basecamp.com",
+    "category": "productivity",
+    "niche": "project-management",
+    "tags": [
+      "productivity",
+      "project-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "height",
+    "title": "Height",
+    "url": "https://height.app",
+    "category": "productivity",
+    "niche": "autonomous-pm",
+    "tags": [
+      "productivity",
+      "autonomous-pm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "plane",
+    "title": "Plane",
+    "url": "https://plane.so",
+    "category": "productivity",
+    "niche": "open-source-pm",
+    "tags": [
+      "productivity",
+      "open-source-pm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "shortcut",
+    "title": "Shortcut",
+    "url": "https://www.shortcut.com",
+    "category": "productivity",
+    "niche": "software-pm",
+    "tags": [
+      "productivity",
+      "software-pm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "productboard",
+    "title": "Productboard",
+    "url": "https://www.productboard.com",
+    "category": "productivity",
+    "niche": "product-management",
+    "tags": [
+      "productivity",
+      "product-management"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dovetail",
+    "title": "Dovetail",
+    "url": "https://dovetail.com",
+    "category": "productivity",
+    "niche": "user-research",
+    "tags": [
+      "productivity",
+      "user-research"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "maze",
+    "title": "Maze",
+    "url": "https://maze.co",
+    "category": "productivity",
+    "niche": "product-testing",
+    "tags": [
+      "productivity",
+      "product-testing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "usertesting",
+    "title": "UserTesting",
+    "url": "https://www.usertesting.com",
+    "category": "productivity",
+    "niche": "ux-insights",
+    "tags": [
+      "productivity",
+      "ux-insights"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "whimsical",
+    "title": "Whimsical",
+    "url": "https://whimsical.com",
+    "category": "productivity",
+    "niche": "diagrams-wireframes",
+    "tags": [
+      "productivity",
+      "diagrams-wireframes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "excalidraw",
+    "title": "Excalidraw",
+    "url": "https://excalidraw.com",
+    "category": "productivity",
+    "niche": "handdrawn-whiteboard",
+    "tags": [
+      "productivity",
+      "handdrawn-whiteboard"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tldraw",
+    "title": "tldraw",
+    "url": "https://www.tldraw.com",
+    "category": "productivity",
+    "niche": "infinite-canvas",
+    "tags": [
+      "productivity",
+      "infinite-canvas"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "eraser",
+    "title": "Eraser",
+    "url": "https://www.eraser.io",
+    "category": "productivity",
+    "niche": "engineering-diagrams",
+    "tags": [
+      "productivity",
+      "engineering-diagrams"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gamma",
+    "title": "Gamma",
+    "url": "https://gamma.app",
+    "category": "productivity",
+    "niche": "ai-presentations",
+    "tags": [
+      "productivity",
+      "ai-presentations"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "beautiful-ai",
+    "title": "Beautiful.ai",
+    "url": "https://www.beautiful.ai",
+    "category": "productivity",
+    "niche": "smart-slides",
+    "tags": [
+      "productivity",
+      "smart-slides"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "chronicle",
+    "title": "Chronicle",
+    "url": "https://chroniclehq.com",
+    "category": "productivity",
+    "niche": "interactive-decks",
+    "tags": [
+      "productivity",
+      "interactive-decks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tome",
+    "title": "Tome",
+    "url": "https://tome.app",
+    "category": "productivity",
+    "niche": "storytelling-decks",
+    "tags": [
+      "productivity",
+      "storytelling-decks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "typeform",
+    "title": "Typeform",
+    "url": "https://www.typeform.com",
+    "category": "productivity",
+    "niche": "conversational-forms",
+    "tags": [
+      "productivity",
+      "conversational-forms"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tally",
+    "title": "Tally",
+    "url": "https://tally.so",
+    "category": "productivity",
+    "niche": "minimal-forms",
+    "tags": [
+      "productivity",
+      "minimal-forms"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fillout",
+    "title": "Fillout",
+    "url": "https://www.fillout.com",
+    "category": "productivity",
+    "niche": "form-builder",
+    "tags": [
+      "productivity",
+      "form-builder"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "calendly",
+    "title": "Calendly",
+    "url": "https://calendly.com",
+    "category": "productivity",
+    "niche": "scheduling",
+    "tags": [
+      "productivity",
+      "scheduling"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "savvycal",
+    "title": "SavvyCal",
+    "url": "https://savvycal.com",
+    "category": "productivity",
+    "niche": "calendar-links",
+    "tags": [
+      "productivity",
+      "calendar-links"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "vimcal",
+    "title": "Vimcal",
+    "url": "https://www.vimcal.com",
+    "category": "productivity",
+    "niche": "fast-calendar",
+    "tags": [
+      "productivity",
+      "fast-calendar"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "amie",
+    "title": "Amie",
+    "url": "https://amie.so",
+    "category": "productivity",
+    "niche": "joyful-calendar",
+    "tags": [
+      "productivity",
+      "joyful-calendar"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sunsama",
+    "title": "Sunsama",
+    "url": "https://www.sunsama.com",
+    "category": "productivity",
+    "niche": "daily-planner",
+    "tags": [
+      "productivity",
+      "daily-planner"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "akiflow",
+    "title": "Akiflow",
+    "url": "https://akiflow.com",
+    "category": "productivity",
+    "niche": "time-blocking",
+    "tags": [
+      "productivity",
+      "time-blocking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "things",
+    "title": "Things",
+    "url": "https://culturedcode.com/things",
+    "category": "productivity",
+    "niche": "apple-tasks",
+    "tags": [
+      "productivity",
+      "apple-tasks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bear",
+    "title": "Bear",
+    "url": "https://bear.app",
+    "category": "productivity",
+    "niche": "markdown-notes",
+    "tags": [
+      "productivity",
+      "markdown-notes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ia-writer",
+    "title": "iA Writer",
+    "url": "https://ia.net/writer",
+    "category": "productivity",
+    "niche": "focused-writing",
+    "tags": [
+      "productivity",
+      "focused-writing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "capacities",
+    "title": "Capacities",
+    "url": "https://capacities.io",
+    "category": "productivity",
+    "niche": "object-notes",
+    "tags": [
+      "productivity",
+      "object-notes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "reflect",
+    "title": "Reflect",
+    "url": "https://reflect.app",
+    "category": "productivity",
+    "niche": "networked-notes",
+    "tags": [
+      "productivity",
+      "networked-notes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tana",
+    "title": "Tana",
+    "url": "https://tana.inc",
+    "category": "productivity",
+    "niche": "supertag-workspace",
+    "tags": [
+      "productivity",
+      "supertag-workspace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "heptabase",
+    "title": "Heptabase",
+    "url": "https://heptabase.com",
+    "category": "productivity",
+    "niche": "visual-notes",
+    "tags": [
+      "productivity",
+      "visual-notes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mymind",
+    "title": "Mymind",
+    "url": "https://mymind.com",
+    "category": "productivity",
+    "niche": "visual-bookmarks",
+    "tags": [
+      "productivity",
+      "visual-bookmarks"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "raindrop-io",
+    "title": "Raindrop.io",
+    "url": "https://raindrop.io",
+    "category": "productivity",
+    "niche": "bookmark-manager",
+    "tags": [
+      "productivity",
+      "bookmark-manager"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "folk",
+    "title": "Folk",
+    "url": "https://www.folk.app",
+    "category": "productivity",
+    "niche": "modern-crm",
+    "tags": [
+      "productivity",
+      "modern-crm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "hubspot",
+    "title": "HubSpot",
+    "url": "https://www.hubspot.com",
+    "category": "productivity",
+    "niche": "crm-platform",
+    "tags": [
+      "productivity",
+      "crm-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "salesforce",
+    "title": "Salesforce",
+    "url": "https://www.salesforce.com",
+    "category": "productivity",
+    "niche": "enterprise-crm",
+    "tags": [
+      "productivity",
+      "enterprise-crm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pipedrive",
+    "title": "Pipedrive",
+    "url": "https://www.pipedrive.com",
+    "category": "productivity",
+    "niche": "sales-crm",
+    "tags": [
+      "productivity",
+      "sales-crm"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "apollo-io",
+    "title": "Apollo.io",
+    "url": "https://www.apollo.io",
+    "category": "productivity",
+    "niche": "sales-intelligence",
+    "tags": [
+      "productivity",
+      "sales-intelligence"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gong",
+    "title": "Gong",
+    "url": "https://www.gong.io",
+    "category": "productivity",
+    "niche": "revenue-ai",
+    "tags": [
+      "productivity",
+      "revenue-ai"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "zapier",
+    "title": "Zapier",
+    "url": "https://zapier.com",
+    "category": "productivity",
+    "niche": "workflow-automation",
+    "tags": [
+      "productivity",
+      "workflow-automation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "make",
+    "title": "Make",
+    "url": "https://www.make.com",
+    "category": "productivity",
+    "niche": "visual-automation",
+    "tags": [
+      "productivity",
+      "visual-automation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "n8n",
+    "title": "n8n",
+    "url": "https://n8n.io",
+    "category": "productivity",
+    "niche": "fair-code-automation",
+    "tags": [
+      "productivity",
+      "fair-code-automation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gumroad",
+    "title": "Gumroad",
+    "url": "https://gumroad.com",
+    "category": "productivity",
+    "niche": "creator-commerce",
+    "tags": [
+      "productivity",
+      "creator-commerce"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "beehiiv",
+    "title": "Beehiiv",
+    "url": "https://www.beehiiv.com",
+    "category": "productivity",
+    "niche": "newsletter-platform",
+    "tags": [
+      "productivity",
+      "newsletter-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "kit-convertkit",
+    "title": "Kit (ConvertKit)",
+    "url": "https://kit.com",
+    "category": "productivity",
+    "niche": "creator-marketing",
+    "tags": [
+      "productivity",
+      "creator-marketing"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ueno",
+    "title": "Ueno",
+    "url": "https://www.ueno.co",
+    "category": "portfolios-studios",
+    "niche": "digital-agency",
+    "tags": [
+      "portfolios-studios",
+      "digital-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fantasy",
+    "title": "Fantasy",
+    "url": "https://fantasy.co",
+    "category": "portfolios-studios",
+    "niche": "product-innovation",
+    "tags": [
+      "portfolios-studios",
+      "product-innovation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "huge",
+    "title": "Huge",
+    "url": "https://www.hugeinc.com",
+    "category": "portfolios-studios",
+    "niche": "creative-consultancy",
+    "tags": [
+      "portfolios-studios",
+      "creative-consultancy"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "r-ga",
+    "title": "R/GA",
+    "url": "https://rga.com",
+    "category": "portfolios-studios",
+    "niche": "innovation-agency",
+    "tags": [
+      "portfolios-studios",
+      "innovation-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "akqa",
+    "title": "AKQA",
+    "url": "https://www.akqa.com",
+    "category": "portfolios-studios",
+    "niche": "design-innovation",
+    "tags": [
+      "portfolios-studios",
+      "design-innovation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "area-17",
+    "title": "Area 17",
+    "url": "https://area17.com",
+    "category": "portfolios-studios",
+    "niche": "brand-digital-studio",
+    "tags": [
+      "portfolios-studios",
+      "brand-digital-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "basic-dept",
+    "title": "Basic/Dept",
+    "url": "https://www.basicagency.com",
+    "category": "portfolios-studios",
+    "niche": "digital-branding",
+    "tags": [
+      "portfolios-studios",
+      "digital-branding"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "clay-global",
+    "title": "Clay Global",
+    "url": "https://clay.global",
+    "category": "portfolios-studios",
+    "niche": "ui-ux-agency",
+    "tags": [
+      "portfolios-studios",
+      "ui-ux-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ramotion",
+    "title": "Ramotion",
+    "url": "https://www.ramotion.com",
+    "category": "portfolios-studios",
+    "niche": "brand-ui-agency",
+    "tags": [
+      "portfolios-studios",
+      "brand-ui-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "red-collar",
+    "title": "Red Collar",
+    "url": "https://redcollar.co",
+    "category": "portfolios-studios",
+    "niche": "creative-dev",
+    "tags": [
+      "portfolios-studios",
+      "creative-dev"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "obys-agency",
+    "title": "Obys Agency",
+    "url": "https://obys.agency",
+    "category": "portfolios-studios",
+    "niche": "editorial-webgl",
+    "tags": [
+      "portfolios-studios",
+      "editorial-webgl"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cuberto",
+    "title": "Cuberto",
+    "url": "https://cuberto.com",
+    "category": "portfolios-studios",
+    "niche": "motion-ui-agency",
+    "tags": [
+      "portfolios-studios",
+      "motion-ui-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "b-ro",
+    "title": "Büro",
+    "url": "https://burocratik.com",
+    "category": "portfolios-studios",
+    "niche": "portuguese-studio",
+    "tags": [
+      "portfolios-studios",
+      "portuguese-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "resn",
+    "title": "Resn",
+    "url": "https://resn.co.nz",
+    "category": "portfolios-studios",
+    "niche": "interactive-studio",
+    "tags": [
+      "portfolios-studios",
+      "interactive-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dogstudio",
+    "title": "Dogstudio",
+    "url": "https://dogstudio.co",
+    "category": "portfolios-studios",
+    "niche": "multidisciplinary-studio",
+    "tags": [
+      "portfolios-studios",
+      "multidisciplinary-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "hello-monday",
+    "title": "Hello Monday",
+    "url": "https://www.hellomonday.com",
+    "category": "portfolios-studios",
+    "niche": "creative-studio",
+    "tags": [
+      "portfolios-studios",
+      "creative-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "monopo",
+    "title": "Monopo",
+    "url": "https://monopo.co.jp",
+    "category": "portfolios-studios",
+    "niche": "tokyo-creative",
+    "tags": [
+      "portfolios-studios",
+      "tokyo-creative"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "griflan",
+    "title": "Griflan",
+    "url": "https://griflan.com",
+    "category": "portfolios-studios",
+    "niche": "brand-motion-studio",
+    "tags": [
+      "portfolios-studios",
+      "brand-motion-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unseen-studio",
+    "title": "Unseen Studio",
+    "url": "https://unseen.co",
+    "category": "portfolios-studios",
+    "niche": "brand-digital",
+    "tags": [
+      "portfolios-studios",
+      "brand-digital"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "off-brand",
+    "title": "Off+Brand",
+    "url": "https://www.itsoffbrand.com",
+    "category": "portfolios-studios",
+    "niche": "webflow-studio",
+    "tags": [
+      "portfolios-studios",
+      "webflow-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "finsweet",
+    "title": "Finsweet",
+    "url": "https://finsweet.com",
+    "category": "portfolios-studios",
+    "niche": "webflow-agency",
+    "tags": [
+      "portfolios-studios",
+      "webflow-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "refokus",
+    "title": "Refokus",
+    "url": "https://www.refokus.com",
+    "category": "portfolios-studios",
+    "niche": "creative-web-agency",
+    "tags": [
+      "portfolios-studios",
+      "creative-web-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "zajno",
+    "title": "Zajno",
+    "url": "https://zajno.com",
+    "category": "portfolios-studios",
+    "niche": "digital-design-studio",
+    "tags": [
+      "portfolios-studios",
+      "digital-design-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unfold",
+    "title": "Unfold",
+    "url": "https://unfold.co",
+    "category": "portfolios-studios",
+    "niche": "product-brand-studio",
+    "tags": [
+      "portfolios-studios",
+      "product-brand-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "smith-diction",
+    "title": "Smith & Diction",
+    "url": "https://smith-diction.com",
+    "category": "portfolios-studios",
+    "niche": "branding-studio",
+    "tags": [
+      "portfolios-studios",
+      "branding-studio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "porto-rocha",
+    "title": "Porto Rocha",
+    "url": "https://portorocha.com",
+    "category": "portfolios-studios",
+    "niche": "design-agency",
+    "tags": [
+      "portfolios-studios",
+      "design-agency"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gretel",
+    "title": "Gretel",
+    "url": "https://gretelny.com",
+    "category": "portfolios-studios",
+    "niche": "brand-strategy",
+    "tags": [
+      "portfolios-studios",
+      "brand-strategy"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "wolff-olins",
+    "title": "Wolff Olins",
+    "url": "https://www.wolffolins.com",
+    "category": "portfolios-studios",
+    "niche": "brand-consultancy",
+    "tags": [
+      "portfolios-studios",
+      "brand-consultancy"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mucho",
+    "title": "Mucho",
+    "url": "https://wearemucho.com",
+    "category": "portfolios-studios",
+    "niche": "graphic-design",
+    "tags": [
+      "portfolios-studios",
+      "graphic-design"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "base-design",
+    "title": "Base Design",
+    "url": "https://www.basedesign.com",
+    "category": "portfolios-studios",
+    "niche": "cultural-branding",
+    "tags": [
+      "portfolios-studios",
+      "cultural-branding"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "brian-lovin",
+    "title": "Brian Lovin",
+    "url": "https://brianlovin.com",
+    "category": "portfolios-studios",
+    "niche": "designer-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "designer-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lee-robinson",
+    "title": "Lee Robinson",
+    "url": "https://leerob.com",
+    "category": "portfolios-studios",
+    "niche": "devrel-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "devrel-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "josh-comeau",
+    "title": "Josh Comeau",
+    "url": "https://www.joshwcomeau.com",
+    "category": "portfolios-studios",
+    "niche": "interactive-blog",
+    "tags": [
+      "portfolios-studios",
+      "interactive-blog"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lynn-fisher",
+    "title": "Lynn Fisher",
+    "url": "https://lynnandtonic.com",
+    "category": "portfolios-studios",
+    "niche": "css-artist-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "css-artist-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "brittany-chiang",
+    "title": "Brittany Chiang",
+    "url": "https://brittanychiang.com",
+    "category": "portfolios-studios",
+    "niche": "engineer-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "engineer-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bruno-simon",
+    "title": "Bruno Simon",
+    "url": "https://bruno-simon.com",
+    "category": "portfolios-studios",
+    "niche": "3d-webgl-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "3d-webgl-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "aristide-benoist",
+    "title": "Aristide Benoist",
+    "url": "https://www.aristidebenoist.com",
+    "category": "portfolios-studios",
+    "niche": "creative-dev-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "creative-dev-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dennis-snellenberg",
+    "title": "Dennis Snellenberg",
+    "url": "https://dennissnellenberg.com",
+    "category": "portfolios-studios",
+    "niche": "freelance-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "freelance-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "jhey-tompkins",
+    "title": "Jhey Tompkins",
+    "url": "https://jhey.dev",
+    "category": "portfolios-studios",
+    "niche": "css-creative-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "css-creative-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "benji-taylor",
+    "title": "Benji Taylor",
+    "url": "https://benji.org",
+    "category": "portfolios-studios",
+    "niche": "design-engineer-portfolio",
+    "tags": [
+      "portfolios-studios",
+      "design-engineer-portfolio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nike",
+    "title": "Nike",
+    "url": "https://www.nike.com",
+    "category": "ecommerce-consumer",
+    "niche": "sportswear-flagship",
+    "tags": [
+      "ecommerce-consumer",
+      "sportswear-flagship"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "adidas",
+    "title": "Adidas",
+    "url": "https://www.adidas.com",
+    "category": "ecommerce-consumer",
+    "niche": "athletic-commerce",
+    "tags": [
+      "ecommerce-consumer",
+      "athletic-commerce"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "patagonia",
+    "title": "Patagonia",
+    "url": "https://www.patagonia.com",
+    "category": "ecommerce-consumer",
+    "niche": "outdoor-editorial",
+    "tags": [
+      "ecommerce-consumer",
+      "outdoor-editorial"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "arc-teryx",
+    "title": "Arc'teryx",
+    "url": "https://arcteryx.com",
+    "category": "ecommerce-consumer",
+    "niche": "technical-outerwear",
+    "tags": [
+      "ecommerce-consumer",
+      "technical-outerwear"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lululemon",
+    "title": "Lululemon",
+    "url": "https://shop.lululemon.com",
+    "category": "ecommerce-consumer",
+    "niche": "athleisure-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "athleisure-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "glossier",
+    "title": "Glossier",
+    "url": "https://www.glossier.com",
+    "category": "ecommerce-consumer",
+    "niche": "beauty-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "beauty-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rhode",
+    "title": "Rhode",
+    "url": "https://www.rhodeskin.com",
+    "category": "ecommerce-consumer",
+    "niche": "minimal-beauty-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "minimal-beauty-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "warby-parker",
+    "title": "Warby Parker",
+    "url": "https://www.warbyparker.com",
+    "category": "ecommerce-consumer",
+    "niche": "eyewear-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "eyewear-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "gentle-monster",
+    "title": "Gentle Monster",
+    "url": "https://www.gentlemonster.com",
+    "category": "ecommerce-consumer",
+    "niche": "avant-garde-eyewear",
+    "tags": [
+      "ecommerce-consumer",
+      "avant-garde-eyewear"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rimowa",
+    "title": "Rimowa",
+    "url": "https://www.rimowa.com",
+    "category": "ecommerce-consumer",
+    "niche": "luxury-luggage",
+    "tags": [
+      "ecommerce-consumer",
+      "luxury-luggage"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "away",
+    "title": "Away",
+    "url": "https://www.awaytravel.com",
+    "category": "ecommerce-consumer",
+    "niche": "travel-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "travel-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "everlane",
+    "title": "Everlane",
+    "url": "https://www.everlane.com",
+    "category": "ecommerce-consumer",
+    "niche": "minimal-apparel",
+    "tags": [
+      "ecommerce-consumer",
+      "minimal-apparel"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cos",
+    "title": "COS",
+    "url": "https://www.cos.com",
+    "category": "ecommerce-consumer",
+    "niche": "architectural-fashion",
+    "tags": [
+      "ecommerce-consumer",
+      "architectural-fashion"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ssense",
+    "title": "SSENSE",
+    "url": "https://www.ssense.com",
+    "category": "ecommerce-consumer",
+    "niche": "editorial-luxury-retail",
+    "tags": [
+      "ecommerce-consumer",
+      "editorial-luxury-retail"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mr-porter",
+    "title": "Mr Porter",
+    "url": "https://www.mrporter.com",
+    "category": "ecommerce-consumer",
+    "niche": "menswear-editorial",
+    "tags": [
+      "ecommerce-consumer",
+      "menswear-editorial"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "farfetch",
+    "title": "Farfetch",
+    "url": "https://www.farfetch.com",
+    "category": "ecommerce-consumer",
+    "niche": "luxury-marketplace",
+    "tags": [
+      "ecommerce-consumer",
+      "luxury-marketplace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "stockx",
+    "title": "StockX",
+    "url": "https://stockx.com",
+    "category": "ecommerce-consumer",
+    "niche": "sneaker-exchange",
+    "tags": [
+      "ecommerce-consumer",
+      "sneaker-exchange"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "goat",
+    "title": "GOAT",
+    "url": "https://www.goat.com",
+    "category": "ecommerce-consumer",
+    "niche": "streetwear-marketplace",
+    "tags": [
+      "ecommerce-consumer",
+      "streetwear-marketplace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "depop",
+    "title": "Depop",
+    "url": "https://www.depop.com",
+    "category": "ecommerce-consumer",
+    "niche": "resale-social",
+    "tags": [
+      "ecommerce-consumer",
+      "resale-social"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "etsy",
+    "title": "Etsy",
+    "url": "https://www.etsy.com",
+    "category": "ecommerce-consumer",
+    "niche": "handmade-marketplace",
+    "tags": [
+      "ecommerce-consumer",
+      "handmade-marketplace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ikea",
+    "title": "IKEA",
+    "url": "https://www.ikea.com",
+    "category": "ecommerce-consumer",
+    "niche": "home-furniture",
+    "tags": [
+      "ecommerce-consumer",
+      "home-furniture"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "herman-miller",
+    "title": "Herman Miller",
+    "url": "https://www.hermanmiller.com",
+    "category": "ecommerce-consumer",
+    "niche": "industrial-furniture",
+    "tags": [
+      "ecommerce-consumer",
+      "industrial-furniture"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "floyd",
+    "title": "Floyd",
+    "url": "https://floydhome.com",
+    "category": "ecommerce-consumer",
+    "niche": "modular-furniture-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "modular-furniture-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "burrow",
+    "title": "Burrow",
+    "url": "https://burrow.com",
+    "category": "ecommerce-consumer",
+    "niche": "sofa-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "sofa-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fellow",
+    "title": "Fellow",
+    "url": "https://fellowproducts.com",
+    "category": "ecommerce-consumer",
+    "niche": "coffee-gear-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "coffee-gear-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "blue-bottle",
+    "title": "Blue Bottle",
+    "url": "https://bluebottlecoffee.com",
+    "category": "ecommerce-consumer",
+    "niche": "specialty-coffee",
+    "tags": [
+      "ecommerce-consumer",
+      "specialty-coffee"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "oatly",
+    "title": "Oatly",
+    "url": "https://www.oatly.com",
+    "category": "ecommerce-consumer",
+    "niche": "playful-cpg",
+    "tags": [
+      "ecommerce-consumer",
+      "playful-cpg"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "liquid-death",
+    "title": "Liquid Death",
+    "url": "https://liquiddeath.com",
+    "category": "ecommerce-consumer",
+    "niche": "punk-beverage",
+    "tags": [
+      "ecommerce-consumer",
+      "punk-beverage"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "olipop",
+    "title": "Olipop",
+    "url": "https://drinkolipop.com",
+    "category": "ecommerce-consumer",
+    "niche": "colorful-dtc",
+    "tags": [
+      "ecommerce-consumer",
+      "colorful-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bang-olufsen",
+    "title": "Bang & Olufsen",
+    "url": "https://www.bang-olufsen.com",
+    "category": "ecommerce-consumer",
+    "niche": "luxury-audio",
+    "tags": [
+      "ecommerce-consumer",
+      "luxury-audio"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "leica",
+    "title": "Leica",
+    "url": "https://leica-camera.com",
+    "category": "ecommerce-consumer",
+    "niche": "precision-cameras",
+    "tags": [
+      "ecommerce-consumer",
+      "precision-cameras"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sony",
+    "title": "Sony",
+    "url": "https://www.sony.com",
+    "category": "ecommerce-consumer",
+    "niche": "consumer-electronics",
+    "tags": [
+      "ecommerce-consumer",
+      "consumer-electronics"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "samsung",
+    "title": "Samsung",
+    "url": "https://www.samsung.com",
+    "category": "ecommerce-consumer",
+    "niche": "electronics-flagship",
+    "tags": [
+      "ecommerce-consumer",
+      "electronics-flagship"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "playstation",
+    "title": "PlayStation",
+    "url": "https://www.playstation.com",
+    "category": "ecommerce-consumer",
+    "niche": "gaming-hardware",
+    "tags": [
+      "ecommerce-consumer",
+      "gaming-hardware"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nintendo",
+    "title": "Nintendo",
+    "url": "https://www.nintendo.com",
+    "category": "ecommerce-consumer",
+    "niche": "playful-gaming",
+    "tags": [
+      "ecommerce-consumer",
+      "playful-gaming"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "steam",
+    "title": "Steam",
+    "url": "https://store.steampowered.com",
+    "category": "ecommerce-consumer",
+    "niche": "pc-gaming-store",
+    "tags": [
+      "ecommerce-consumer",
+      "pc-gaming-store"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "epic-games",
+    "title": "Epic Games",
+    "url": "https://store.epicgames.com",
+    "category": "ecommerce-consumer",
+    "niche": "game-storefront",
+    "tags": [
+      "ecommerce-consumer",
+      "game-storefront"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "booking-com",
+    "title": "Booking.com",
+    "url": "https://www.booking.com",
+    "category": "ecommerce-consumer",
+    "niche": "travel-booking",
+    "tags": [
+      "ecommerce-consumer",
+      "travel-booking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "expedia",
+    "title": "Expedia",
+    "url": "https://www.expedia.com",
+    "category": "ecommerce-consumer",
+    "niche": "travel-marketplace",
+    "tags": [
+      "ecommerce-consumer",
+      "travel-marketplace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "hipcamp",
+    "title": "Hipcamp",
+    "url": "https://www.hipcamp.com",
+    "category": "ecommerce-consumer",
+    "niche": "outdoor-stays",
+    "tags": [
+      "ecommerce-consumer",
+      "outdoor-stays"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "tesla",
+    "title": "Tesla",
+    "url": "https://www.tesla.com",
+    "category": "aerospace-hardware",
+    "niche": "ev-energy",
+    "tags": [
+      "aerospace-hardware",
+      "ev-energy"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lucid-motors",
+    "title": "Lucid Motors",
+    "url": "https://lucidmotors.com",
+    "category": "aerospace-hardware",
+    "niche": "luxury-ev",
+    "tags": [
+      "aerospace-hardware",
+      "luxury-ev"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bmw",
+    "title": "BMW",
+    "url": "https://www.bmw.com",
+    "category": "aerospace-hardware",
+    "niche": "automotive-flagship",
+    "tags": [
+      "aerospace-hardware",
+      "automotive-flagship"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mercedes-benz",
+    "title": "Mercedes-Benz",
+    "url": "https://www.mercedes-benz.com",
+    "category": "aerospace-hardware",
+    "niche": "luxury-automotive",
+    "tags": [
+      "aerospace-hardware",
+      "luxury-automotive"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ferrari",
+    "title": "Ferrari",
+    "url": "https://www.ferrari.com",
+    "category": "aerospace-hardware",
+    "niche": "supercar-brand",
+    "tags": [
+      "aerospace-hardware",
+      "supercar-brand"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bugatti",
+    "title": "Bugatti",
+    "url": "https://www.bugatti.com",
+    "category": "aerospace-hardware",
+    "niche": "hypercar-brand",
+    "tags": [
+      "aerospace-hardware",
+      "hypercar-brand"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lamborghini",
+    "title": "Lamborghini",
+    "url": "https://www.lamborghini.com",
+    "category": "aerospace-hardware",
+    "niche": "supercar-editorial",
+    "tags": [
+      "aerospace-hardware",
+      "supercar-editorial"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "aston-martin",
+    "title": "Aston Martin",
+    "url": "https://www.astonmartin.com",
+    "category": "aerospace-hardware",
+    "niche": "british-luxury-auto",
+    "tags": [
+      "aerospace-hardware",
+      "british-luxury-auto"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "blue-origin",
+    "title": "Blue Origin",
+    "url": "https://www.blueorigin.com",
+    "category": "aerospace-hardware",
+    "niche": "spaceflight",
+    "tags": [
+      "aerospace-hardware",
+      "spaceflight"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rocket-lab",
+    "title": "Rocket Lab",
+    "url": "https://www.rocketlabusa.com",
+    "category": "aerospace-hardware",
+    "niche": "small-launch",
+    "tags": [
+      "aerospace-hardware",
+      "small-launch"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "joby-aviation",
+    "title": "Joby Aviation",
+    "url": "https://www.jobyaviation.com",
+    "category": "aerospace-hardware",
+    "niche": "evtol-aircraft",
+    "tags": [
+      "aerospace-hardware",
+      "evtol-aircraft"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "archer-aviation",
+    "title": "Archer Aviation",
+    "url": "https://archer.com",
+    "category": "aerospace-hardware",
+    "niche": "air-taxi",
+    "tags": [
+      "aerospace-hardware",
+      "air-taxi"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "waymo",
+    "title": "Waymo",
+    "url": "https://waymo.com",
+    "category": "aerospace-hardware",
+    "niche": "autonomous-driving",
+    "tags": [
+      "aerospace-hardware",
+      "autonomous-driving"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "boston-dynamics",
+    "title": "Boston Dynamics",
+    "url": "https://bostondynamics.com",
+    "category": "aerospace-hardware",
+    "niche": "robotics",
+    "tags": [
+      "aerospace-hardware",
+      "robotics"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unitree",
+    "title": "Unitree",
+    "url": "https://www.unitree.com",
+    "category": "aerospace-hardware",
+    "niche": "quadruped-humanoid",
+    "tags": [
+      "aerospace-hardware",
+      "quadruped-humanoid"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "neuralink",
+    "title": "Neuralink",
+    "url": "https://neuralink.com",
+    "category": "aerospace-hardware",
+    "niche": "brain-interface",
+    "tags": [
+      "aerospace-hardware",
+      "brain-interface"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-boring-company",
+    "title": "The Boring Company",
+    "url": "https://www.boringcompany.com",
+    "category": "aerospace-hardware",
+    "niche": "tunnel-transit",
+    "tags": [
+      "aerospace-hardware",
+      "tunnel-transit"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nvidia",
+    "title": "NVIDIA",
+    "url": "https://www.nvidia.com",
+    "category": "aerospace-hardware",
+    "niche": "gpu-ai-hardware",
+    "tags": [
+      "aerospace-hardware",
+      "gpu-ai-hardware"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "amd",
+    "title": "AMD",
+    "url": "https://www.amd.com",
+    "category": "aerospace-hardware",
+    "niche": "semiconductors",
+    "tags": [
+      "aerospace-hardware",
+      "semiconductors"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "arm",
+    "title": "ARM",
+    "url": "https://www.arm.com",
+    "category": "aerospace-hardware",
+    "niche": "chip-architecture",
+    "tags": [
+      "aerospace-hardware",
+      "chip-architecture"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-new-york-times",
+    "title": "The New York Times",
+    "url": "https://www.nytimes.com",
+    "category": "media-editorial",
+    "niche": "newspaper-editorial",
+    "tags": [
+      "media-editorial",
+      "newspaper-editorial"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-guardian",
+    "title": "The Guardian",
+    "url": "https://www.theguardian.com",
+    "category": "media-editorial",
+    "niche": "news-grid",
+    "tags": [
+      "media-editorial",
+      "news-grid"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-atlantic",
+    "title": "The Atlantic",
+    "url": "https://www.theatlantic.com",
+    "category": "media-editorial",
+    "niche": "longform-magazine",
+    "tags": [
+      "media-editorial",
+      "longform-magazine"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-new-yorker",
+    "title": "The New Yorker",
+    "url": "https://www.newyorker.com",
+    "category": "media-editorial",
+    "niche": "literary-editorial",
+    "tags": [
+      "media-editorial",
+      "literary-editorial"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "financial-times",
+    "title": "Financial Times",
+    "url": "https://www.ft.com",
+    "category": "media-editorial",
+    "niche": "salmon-financial-news",
+    "tags": [
+      "media-editorial",
+      "salmon-financial-news"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "the-economist",
+    "title": "The Economist",
+    "url": "https://www.economist.com",
+    "category": "media-editorial",
+    "niche": "global-weekly",
+    "tags": [
+      "media-editorial",
+      "global-weekly"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "techcrunch",
+    "title": "TechCrunch",
+    "url": "https://techcrunch.com",
+    "category": "media-editorial",
+    "niche": "startup-media",
+    "tags": [
+      "media-editorial",
+      "startup-media"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rest-of-world",
+    "title": "Rest of World",
+    "url": "https://restofworld.org",
+    "category": "media-editorial",
+    "niche": "global-tech-journalism",
+    "tags": [
+      "media-editorial",
+      "global-tech-journalism"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pudding-cool",
+    "title": "Pudding.cool",
+    "url": "https://pudding.cool",
+    "category": "media-editorial",
+    "niche": "visual-data-essays",
+    "tags": [
+      "media-editorial",
+      "visual-data-essays"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "it-s-nice-that",
+    "title": "It's Nice That",
+    "url": "https://www.itsnicethat.com",
+    "category": "media-editorial",
+    "niche": "creative-journal",
+    "tags": [
+      "media-editorial",
+      "creative-journal"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "brand-new",
+    "title": "Brand New",
+    "url": "https://www.underconsideration.com/brandnew",
+    "category": "media-editorial",
+    "niche": "identity-critique",
+    "tags": [
+      "media-editorial",
+      "identity-critique"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "typewolf",
+    "title": "Typewolf",
+    "url": "https://www.typewolf.com",
+    "category": "media-editorial",
+    "niche": "typography-showcase",
+    "tags": [
+      "media-editorial",
+      "typography-showcase"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fonts-in-use",
+    "title": "Fonts In Use",
+    "url": "https://fontsinuse.com",
+    "category": "media-editorial",
+    "niche": "type-archive",
+    "tags": [
+      "media-editorial",
+      "type-archive"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "siteinspire",
+    "title": "SiteInspire",
+    "url": "https://www.siteinspire.com",
+    "category": "media-editorial",
+    "niche": "web-gallery",
+    "tags": [
+      "media-editorial",
+      "web-gallery"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "minimal-gallery",
+    "title": "Minimal Gallery",
+    "url": "https://minimal.gallery",
+    "category": "media-editorial",
+    "niche": "minimal-web-gallery",
+    "tags": [
+      "media-editorial",
+      "minimal-web-gallery"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dark-mode-design",
+    "title": "Dark Mode Design",
+    "url": "https://www.darkmodedesign.com",
+    "category": "media-editorial",
+    "niche": "dark-ui-gallery",
+    "tags": [
+      "media-editorial",
+      "dark-ui-gallery"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "saas-landing-page",
+    "title": "SaaS Landing Page",
+    "url": "https://saaslandingpage.com",
+    "category": "media-editorial",
+    "niche": "saas-gallery",
+    "tags": [
+      "media-editorial",
+      "saas-gallery"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "curated-design",
+    "title": "Curated Design",
+    "url": "https://www.curated.design",
+    "category": "media-editorial",
+    "niche": "web-curation",
+    "tags": [
+      "media-editorial",
+      "web-curation"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "spotify",
+    "title": "Spotify",
+    "url": "https://open.spotify.com",
+    "category": "media-editorial",
+    "niche": "music-streaming",
+    "tags": [
+      "media-editorial",
+      "music-streaming"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "netflix",
+    "title": "Netflix",
+    "url": "https://www.netflix.com",
+    "category": "media-editorial",
+    "niche": "video-streaming",
+    "tags": [
+      "media-editorial",
+      "video-streaming"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "youtube",
+    "title": "YouTube",
+    "url": "https://www.youtube.com",
+    "category": "media-editorial",
+    "niche": "video-platform",
+    "tags": [
+      "media-editorial",
+      "video-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "vimeo",
+    "title": "Vimeo",
+    "url": "https://vimeo.com",
+    "category": "media-editorial",
+    "niche": "creator-video",
+    "tags": [
+      "media-editorial",
+      "creator-video"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "twitch",
+    "title": "Twitch",
+    "url": "https://www.twitch.tv",
+    "category": "media-editorial",
+    "niche": "live-streaming",
+    "tags": [
+      "media-editorial",
+      "live-streaming"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "letterboxd",
+    "title": "Letterboxd",
+    "url": "https://letterboxd.com",
+    "category": "media-editorial",
+    "niche": "film-community",
+    "tags": [
+      "media-editorial",
+      "film-community"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "goodreads",
+    "title": "Goodreads",
+    "url": "https://www.goodreads.com",
+    "category": "media-editorial",
+    "niche": "reading-social",
+    "tags": [
+      "media-editorial",
+      "reading-social"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "pinterest",
+    "title": "Pinterest",
+    "url": "https://www.pinterest.com",
+    "category": "media-editorial",
+    "niche": "masonry-discovery",
+    "tags": [
+      "media-editorial",
+      "masonry-discovery"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "unsplash",
+    "title": "Unsplash",
+    "url": "https://unsplash.com",
+    "category": "media-editorial",
+    "niche": "photography-platform",
+    "tags": [
+      "media-editorial",
+      "photography-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "medium",
+    "title": "Medium",
+    "url": "https://medium.com",
+    "category": "media-editorial",
+    "niche": "publishing-platform",
+    "tags": [
+      "media-editorial",
+      "publishing-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "reddit",
+    "title": "Reddit",
+    "url": "https://www.reddit.com",
+    "category": "media-editorial",
+    "niche": "community-forums",
+    "tags": [
+      "media-editorial",
+      "community-forums"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "discord",
+    "title": "Discord",
+    "url": "https://discord.com",
+    "category": "media-editorial",
+    "niche": "community-chat",
+    "tags": [
+      "media-editorial",
+      "community-chat"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "solana",
+    "title": "Solana",
+    "url": "https://solana.com",
+    "category": "crypto-web3",
+    "niche": "layer1-blockchain",
+    "tags": [
+      "crypto-web3",
+      "layer1-blockchain"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ethereum-org",
+    "title": "Ethereum.org",
+    "url": "https://ethereum.org",
+    "category": "crypto-web3",
+    "niche": "open-protocol",
+    "tags": [
+      "crypto-web3",
+      "open-protocol"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "base",
+    "title": "Base",
+    "url": "https://www.base.org",
+    "category": "crypto-web3",
+    "niche": "coinbase-l2",
+    "tags": [
+      "crypto-web3",
+      "coinbase-l2"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sui",
+    "title": "Sui",
+    "url": "https://sui.io",
+    "category": "crypto-web3",
+    "niche": "move-layer1",
+    "tags": [
+      "crypto-web3",
+      "move-layer1"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "aptos",
+    "title": "Aptos",
+    "url": "https://aptosfoundation.org",
+    "category": "crypto-web3",
+    "niche": "layer1-network",
+    "tags": [
+      "crypto-web3",
+      "layer1-network"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "polygon",
+    "title": "Polygon",
+    "url": "https://polygon.technology",
+    "category": "crypto-web3",
+    "niche": "ethereum-scaling",
+    "tags": [
+      "crypto-web3",
+      "ethereum-scaling"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "avalanche",
+    "title": "Avalanche",
+    "url": "https://www.avax.network",
+    "category": "crypto-web3",
+    "niche": "subnets-l1",
+    "tags": [
+      "crypto-web3",
+      "subnets-l1"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ledger",
+    "title": "Ledger",
+    "url": "https://www.ledger.com",
+    "category": "crypto-web3",
+    "niche": "hardware-wallet",
+    "tags": [
+      "crypto-web3",
+      "hardware-wallet"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "trezor",
+    "title": "Trezor",
+    "url": "https://trezor.io",
+    "category": "crypto-web3",
+    "niche": "cold-storage",
+    "tags": [
+      "crypto-web3",
+      "cold-storage"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "metamask",
+    "title": "MetaMask",
+    "url": "https://metamask.io",
+    "category": "crypto-web3",
+    "niche": "web3-wallet",
+    "tags": [
+      "crypto-web3",
+      "web3-wallet"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "safe",
+    "title": "Safe",
+    "url": "https://safe.global",
+    "category": "crypto-web3",
+    "niche": "multisig-treasury",
+    "tags": [
+      "crypto-web3",
+      "multisig-treasury"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "aave",
+    "title": "Aave",
+    "url": "https://aave.com",
+    "category": "crypto-web3",
+    "niche": "defi-lending",
+    "tags": [
+      "crypto-web3",
+      "defi-lending"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lido",
+    "title": "Lido",
+    "url": "https://lido.fi",
+    "category": "crypto-web3",
+    "niche": "liquid-staking",
+    "tags": [
+      "crypto-web3",
+      "liquid-staking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "eigenlayer",
+    "title": "EigenLayer",
+    "url": "https://www.eigenlayer.xyz",
+    "category": "crypto-web3",
+    "niche": "restaking",
+    "tags": [
+      "crypto-web3",
+      "restaking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "hyperliquid",
+    "title": "Hyperliquid",
+    "url": "https://hyperfoundation.org",
+    "category": "crypto-web3",
+    "niche": "onchain-orderbook",
+    "tags": [
+      "crypto-web3",
+      "onchain-orderbook"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "polymarket",
+    "title": "Polymarket",
+    "url": "https://polymarket.com",
+    "category": "crypto-web3",
+    "niche": "prediction-market",
+    "tags": [
+      "crypto-web3",
+      "prediction-market"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "opensea",
+    "title": "OpenSea",
+    "url": "https://opensea.io",
+    "category": "crypto-web3",
+    "niche": "nft-marketplace",
+    "tags": [
+      "crypto-web3",
+      "nft-marketplace"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "zora",
+    "title": "Zora",
+    "url": "https://zora.co",
+    "category": "crypto-web3",
+    "niche": "onchain-media",
+    "tags": [
+      "crypto-web3",
+      "onchain-media"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dune",
+    "title": "Dune",
+    "url": "https://dune.com",
+    "category": "crypto-web3",
+    "niche": "crypto-analytics",
+    "tags": [
+      "crypto-web3",
+      "crypto-analytics"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nansen",
+    "title": "Nansen",
+    "url": "https://www.nansen.ai",
+    "category": "crypto-web3",
+    "niche": "onchain-intelligence",
+    "tags": [
+      "crypto-web3",
+      "onchain-intelligence"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "duolingo",
+    "title": "Duolingo",
+    "url": "https://www.duolingo.com",
+    "category": "health-lifestyle",
+    "niche": "gamified-learning",
+    "tags": [
+      "health-lifestyle",
+      "gamified-learning"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "brilliant",
+    "title": "Brilliant",
+    "url": "https://brilliant.org",
+    "category": "health-lifestyle",
+    "niche": "interactive-stem",
+    "tags": [
+      "health-lifestyle",
+      "interactive-stem"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "khan-academy",
+    "title": "Khan Academy",
+    "url": "https://www.khanacademy.org",
+    "category": "health-lifestyle",
+    "niche": "free-education",
+    "tags": [
+      "health-lifestyle",
+      "free-education"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "coursera",
+    "title": "Coursera",
+    "url": "https://www.coursera.org",
+    "category": "health-lifestyle",
+    "niche": "online-courses",
+    "tags": [
+      "health-lifestyle",
+      "online-courses"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "masterclass",
+    "title": "MasterClass",
+    "url": "https://www.masterclass.com",
+    "category": "health-lifestyle",
+    "niche": "cinematic-learning",
+    "tags": [
+      "health-lifestyle",
+      "cinematic-learning"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "skillshare",
+    "title": "Skillshare",
+    "url": "https://www.skillshare.com",
+    "category": "health-lifestyle",
+    "niche": "creative-classes",
+    "tags": [
+      "health-lifestyle",
+      "creative-classes"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "maven",
+    "title": "Maven",
+    "url": "https://maven.com",
+    "category": "health-lifestyle",
+    "niche": "cohort-courses",
+    "tags": [
+      "health-lifestyle",
+      "cohort-courses"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "noom",
+    "title": "Noom",
+    "url": "https://www.noom.com",
+    "category": "health-lifestyle",
+    "niche": "behavior-health",
+    "tags": [
+      "health-lifestyle",
+      "behavior-health"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "myfitnesspal",
+    "title": "MyFitnessPal",
+    "url": "https://www.myfitnesspal.com",
+    "category": "health-lifestyle",
+    "niche": "nutrition-tracking",
+    "tags": [
+      "health-lifestyle",
+      "nutrition-tracking"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "alltrails",
+    "title": "AllTrails",
+    "url": "https://www.alltrails.com",
+    "category": "health-lifestyle",
+    "niche": "outdoor-maps",
+    "tags": [
+      "health-lifestyle",
+      "outdoor-maps"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "komoot",
+    "title": "Komoot",
+    "url": "https://www.komoot.com",
+    "category": "health-lifestyle",
+    "niche": "route-planning",
+    "tags": [
+      "health-lifestyle",
+      "route-planning"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "garmin",
+    "title": "Garmin",
+    "url": "https://www.garmin.com",
+    "category": "health-lifestyle",
+    "niche": "gps-wearables",
+    "tags": [
+      "health-lifestyle",
+      "gps-wearables"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "withings",
+    "title": "Withings",
+    "url": "https://www.withings.com",
+    "category": "health-lifestyle",
+    "niche": "smart-health-devices",
+    "tags": [
+      "health-lifestyle",
+      "smart-health-devices"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "therabody",
+    "title": "Therabody",
+    "url": "https://www.therabody.com",
+    "category": "health-lifestyle",
+    "niche": "recovery-hardware",
+    "tags": [
+      "health-lifestyle",
+      "recovery-hardware"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ag1",
+    "title": "AG1",
+    "url": "https://drinkag1.com",
+    "category": "health-lifestyle",
+    "niche": "supplement-dtc",
+    "tags": [
+      "health-lifestyle",
+      "supplement-dtc"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "seed",
+    "title": "Seed",
+    "url": "https://seed.com",
+    "category": "health-lifestyle",
+    "niche": "microbiome-science",
+    "tags": [
+      "health-lifestyle",
+      "microbiome-science"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "ro",
+    "title": "Ro",
+    "url": "https://ro.co",
+    "category": "health-lifestyle",
+    "niche": "digital-clinic",
+    "tags": [
+      "health-lifestyle",
+      "digital-clinic"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "one-medical",
+    "title": "One Medical",
+    "url": "https://www.onemedical.com",
+    "category": "health-lifestyle",
+    "niche": "modern-primary-care",
+    "tags": [
+      "health-lifestyle",
+      "modern-primary-care"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "spring-health",
+    "title": "Spring Health",
+    "url": "https://www.springhealth.com",
+    "category": "health-lifestyle",
+    "niche": "mental-health-b2b",
+    "tags": [
+      "health-lifestyle",
+      "mental-health-b2b"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "betterhelp",
+    "title": "BetterHelp",
+    "url": "https://www.betterhelp.com",
+    "category": "health-lifestyle",
+    "niche": "online-therapy",
+    "tags": [
+      "health-lifestyle",
+      "online-therapy"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "auth0",
+    "title": "Auth0",
+    "url": "https://auth0.com",
+    "category": "security-enterprise",
+    "niche": "identity-platform",
+    "tags": [
+      "security-enterprise",
+      "identity-platform"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "bitwarden",
+    "title": "Bitwarden",
+    "url": "https://bitwarden.com",
+    "category": "security-enterprise",
+    "niche": "open-source-passwords",
+    "tags": [
+      "security-enterprise",
+      "open-source-passwords"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "proton",
+    "title": "Proton",
+    "url": "https://proton.me",
+    "category": "security-enterprise",
+    "niche": "privacy-suite",
+    "tags": [
+      "security-enterprise",
+      "privacy-suite"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mullvad",
+    "title": "Mullvad",
+    "url": "https://mullvad.net",
+    "category": "security-enterprise",
+    "niche": "privacy-vpn",
+    "tags": [
+      "security-enterprise",
+      "privacy-vpn"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "nordvpn",
+    "title": "NordVPN",
+    "url": "https://nordvpn.com",
+    "category": "security-enterprise",
+    "niche": "consumer-vpn",
+    "tags": [
+      "security-enterprise",
+      "consumer-vpn"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "zscaler",
+    "title": "Zscaler",
+    "url": "https://www.zscaler.com",
+    "category": "security-enterprise",
+    "niche": "cloud-security",
+    "tags": [
+      "security-enterprise",
+      "cloud-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "palo-alto-networks",
+    "title": "Palo Alto Networks",
+    "url": "https://www.paloaltonetworks.com",
+    "category": "security-enterprise",
+    "niche": "cybersecurity",
+    "tags": [
+      "security-enterprise",
+      "cybersecurity"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sentinelone",
+    "title": "SentinelOne",
+    "url": "https://www.sentinelone.com",
+    "category": "security-enterprise",
+    "niche": "ai-endpoint-security",
+    "tags": [
+      "security-enterprise",
+      "ai-endpoint-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lacework",
+    "title": "Lacework",
+    "url": "https://www.lacework.com",
+    "category": "security-enterprise",
+    "niche": "cloud-security",
+    "tags": [
+      "security-enterprise",
+      "cloud-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "socket",
+    "title": "Socket",
+    "url": "https://socket.dev",
+    "category": "security-enterprise",
+    "niche": "supply-chain-security",
+    "tags": [
+      "security-enterprise",
+      "supply-chain-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "semgrep",
+    "title": "Semgrep",
+    "url": "https://semgrep.dev",
+    "category": "security-enterprise",
+    "niche": "code-security",
+    "tags": [
+      "security-enterprise",
+      "code-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "aikido-security",
+    "title": "Aikido Security",
+    "url": "https://www.aikido.dev",
+    "category": "security-enterprise",
+    "niche": "developer-security",
+    "tags": [
+      "security-enterprise",
+      "developer-security"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "secureframe",
+    "title": "Secureframe",
+    "url": "https://secureframe.com",
+    "category": "security-enterprise",
+    "niche": "compliance",
+    "tags": [
+      "security-enterprise",
+      "compliance"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "thoropass",
+    "title": "Thoropass",
+    "url": "https://thoropass.com",
+    "category": "security-enterprise",
+    "niche": "infosec-compliance",
+    "tags": [
+      "security-enterprise",
+      "infosec-compliance"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dbt-labs",
+    "title": "dbt Labs",
+    "url": "https://www.getdbt.com",
+    "category": "data-analytics",
+    "niche": "analytics-engineering",
+    "tags": [
+      "data-analytics",
+      "analytics-engineering"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "fivetran",
+    "title": "Fivetran",
+    "url": "https://www.fivetran.com",
+    "category": "data-analytics",
+    "niche": "data-pipelines",
+    "tags": [
+      "data-analytics",
+      "data-pipelines"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "airbyte",
+    "title": "Airbyte",
+    "url": "https://airbyte.com",
+    "category": "data-analytics",
+    "niche": "open-source-elt",
+    "tags": [
+      "data-analytics",
+      "open-source-elt"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "dagster",
+    "title": "Dagster",
+    "url": "https://dagster.io",
+    "category": "data-analytics",
+    "niche": "data-orchestration",
+    "tags": [
+      "data-analytics",
+      "data-orchestration"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "prefect",
+    "title": "Prefect",
+    "url": "https://www.prefect.io",
+    "category": "data-analytics",
+    "niche": "workflow-orchestration",
+    "tags": [
+      "data-analytics",
+      "workflow-orchestration"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "confluent",
+    "title": "Confluent",
+    "url": "https://www.confluent.io",
+    "category": "data-analytics",
+    "niche": "data-streaming",
+    "tags": [
+      "data-analytics",
+      "data-streaming"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "redpanda",
+    "title": "Redpanda",
+    "url": "https://www.redpanda.com",
+    "category": "data-analytics",
+    "niche": "streaming-data",
+    "tags": [
+      "data-analytics",
+      "streaming-data"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "elastic",
+    "title": "Elastic",
+    "url": "https://www.elastic.co",
+    "category": "data-analytics",
+    "niche": "search-analytics",
+    "tags": [
+      "data-analytics",
+      "search-analytics"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "mongodb",
+    "title": "MongoDB",
+    "url": "https://www.mongodb.com",
+    "category": "data-analytics",
+    "niche": "document-database",
+    "tags": [
+      "data-analytics",
+      "document-database"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "redis",
+    "title": "Redis",
+    "url": "https://redis.io",
+    "category": "data-analytics",
+    "niche": "in-memory-data",
+    "tags": [
+      "data-analytics",
+      "in-memory-data"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "cockroach-labs",
+    "title": "Cockroach Labs",
+    "url": "https://www.cockroachlabs.com",
+    "category": "data-analytics",
+    "niche": "distributed-sql",
+    "tags": [
+      "data-analytics",
+      "distributed-sql"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "timescale",
+    "title": "Timescale",
+    "url": "https://www.timescale.com",
+    "category": "data-analytics",
+    "niche": "time-series-postgres",
+    "tags": [
+      "data-analytics",
+      "time-series-postgres"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "duckdb",
+    "title": "DuckDB",
+    "url": "https://duckdb.org",
+    "category": "data-analytics",
+    "niche": "in-process-olap",
+    "tags": [
+      "data-analytics",
+      "in-process-olap"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "preset",
+    "title": "Preset",
+    "url": "https://preset.io",
+    "category": "data-analytics",
+    "niche": "superset-bi",
+    "tags": [
+      "data-analytics",
+      "superset-bi"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "omni",
+    "title": "Omni",
+    "url": "https://omni.co",
+    "category": "data-analytics",
+    "niche": "modern-bi",
+    "tags": [
+      "data-analytics",
+      "modern-bi"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "lightdash",
+    "title": "Lightdash",
+    "url": "https://www.lightdash.com",
+    "category": "data-analytics",
+    "niche": "open-source-bi",
+    "tags": [
+      "data-analytics",
+      "open-source-bi"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "sigma-computing",
+    "title": "Sigma Computing",
+    "url": "https://www.sigmacomputing.com",
+    "category": "data-analytics",
+    "niche": "cloud-spreadsheets",
+    "tags": [
+      "data-analytics",
+      "cloud-spreadsheets"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "equals",
+    "title": "Equals",
+    "url": "https://equals.com",
+    "category": "data-analytics",
+    "niche": "next-gen-spreadsheet",
+    "tags": [
+      "data-analytics",
+      "next-gen-spreadsheet"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "rows",
+    "title": "Rows",
+    "url": "https://rows.com",
+    "category": "data-analytics",
+    "niche": "modern-spreadsheet",
+    "tags": [
+      "data-analytics",
+      "modern-spreadsheet"
+    ],
+    "origin": "v2-new"
+  },
+  {
+    "slug": "plausible",
+    "title": "Plausible",
+    "url": "https://plausible.io",
+    "category": "data-analytics",
+    "niche": "privacy-analytics",
+    "tags": [
+      "data-analytics",
+      "privacy-analytics"
+    ],
+    "origin": "v2-new"
+  }
+]
